@@ -1,0 +1,2998 @@
+{
+ "name": "source-located-search-gutenberg-299",
+ "description": "299 random English public-domain Project Gutenberg texts, the subset actually indexed into db/. Sampled (seed=20261215) from the local mirror. Each file ships as the public-domain body only: the Project Gutenberg header, credits block and licence footer are stripped by CorpusVault's gutenberg cleaner, so the digests below are of the shipped bytes. Titles, authors and ebook ids are kept here and in the database's documents table as provenance.",
+ "count": 299,
+ "seed": 20261215,
+ "works": [
+  {
+   "ebook_id": "25338",
+   "doc_id": "pg25338",
+   "rel_path": "pg25338.txt",
+   "title": "The Idea of God in Early Religions",
+   "author": "Jevons, F. B. (Frank Byron), 1858-1936",
+   "language": "English",
+   "bytes": 237089,
+   "sha256": "8db8499b5c8935900e346d04be89443263b4637e3c4d11a413bb006173e7437c"
+  },
+  {
+   "ebook_id": "27009",
+   "doc_id": "pg27009",
+   "rel_path": "pg27009.txt",
+   "title": "Notes and Queries, Number 212, November 19, 1853\nA Medium of Inter-communication for Literary Men, Artists, Antiquaries, Genealogists, etc.",
+   "author": "Various; Bell, George, 1814-1890 [Editor]",
+   "language": "English",
+   "bytes": 139309,
+   "sha256": "363c38126473b47b303784c2b86de35c0bf2540e4aa5270081c3b51c1364fdcd"
+  },
+  {
+   "ebook_id": "18602",
+   "doc_id": "pg18602",
+   "rel_path": "pg18602.txt",
+   "title": "The Fourth \"R\"",
+   "author": "Smith, George O. (George Oliver), 1911-1981",
+   "language": "English",
+   "bytes": 365180,
+   "sha256": "d5c400bd649b6c040c5313187310b25196499c41a75816d0af4f3a0853531ce3"
+  },
+  {
+   "ebook_id": "22082",
+   "doc_id": "pg22082",
+   "rel_path": "pg22082.txt",
+   "title": "The Emancipation Proclamation",
+   "author": "Lincoln, Abraham, 1809-1865",
+   "language": "English",
+   "bytes": 3843,
+   "sha256": "514b2a459f89da04b7c61cfb42da614ba5695c5c4dfb9147f1e04f271db5c86b"
+  },
+  {
+   "ebook_id": "15982",
+   "doc_id": "pg15982",
+   "rel_path": "pg15982.txt",
+   "title": "Woman As She Should Be; Or, Agnes Wiltshire",
+   "author": "Herbert, Mary E.",
+   "language": "English",
+   "bytes": 177098,
+   "sha256": "155cf296eb1c68ba31af2c698bcaa89f393453e521964d5f670b4e5517a44a25"
+  },
+  {
+   "ebook_id": "24104",
+   "doc_id": "pg24104",
+   "rel_path": "pg24104.txt",
+   "title": "The Aliens",
+   "author": "Leinster, Murray, 1896-1975; Van Dongen, H. R., 1920-2010 [Illustrator]",
+   "language": "English",
+   "bytes": 81948,
+   "sha256": "4478f2ef2baacba78de6fe6e47eca7da3b94dce9851409cc622936e9a078b008"
+  },
+  {
+   "ebook_id": "18267",
+   "doc_id": "pg18267",
+   "rel_path": "pg18267.txt",
+   "title": "We Philologists\nComplete Works of Friedrich Nietzsche, Volume 8",
+   "author": "Nietzsche, Friedrich Wilhelm, 1844-1900; Levy, Oscar, 1867-1946 [Editor]; Kennedy, J. M. (John McFarland) [Translator]",
+   "language": "English",
+   "bytes": 114741,
+   "sha256": "5be4bd7e94bf9380b634d6bce53882b6420a04cff3a6b95a93ae71cade347fc8"
+  },
+  {
+   "ebook_id": "17626",
+   "doc_id": "pg17626",
+   "rel_path": "pg17626.txt",
+   "title": "The Lost Gospel and Its Contents\nOr, The Author of \"Supernatural Religion\" Refuted by Himself",
+   "author": "Sadler, M. F. (Michael Ferrebee), 1819-1895",
+   "language": "English",
+   "bytes": 318532,
+   "sha256": "0fba744526544aa308605a0b0c62b829b2b6a287d5feba88a348019f904c50d7"
+  },
+  {
+   "ebook_id": "28536",
+   "doc_id": "pg28536",
+   "rel_path": "pg28536.txt",
+   "title": "The Astronomy of the Bible\nAn Elementary Commentary on the Astronomical References of Holy Scripture",
+   "author": "Maunder, E. Walter (Edward Walter), 1851-1928",
+   "language": "English",
+   "bytes": 614387,
+   "sha256": "c8e74496a024c32bbc87d0ccb478e9f1436207b5c7a66f4c47bd1052c716dba0"
+  },
+  {
+   "ebook_id": "2151",
+   "doc_id": "pg2151",
+   "rel_path": "pg2151.txt",
+   "title": "The Works of Edgar Allan Poe \u2014 Volume 5",
+   "author": "Poe, Edgar Allan, 1809-1849",
+   "language": "English",
+   "bytes": 475568,
+   "sha256": "f742ee4bbdfb29f4b1bed2be514b6867e7ee173a66971e8cad559931bcfda58a"
+  },
+  {
+   "ebook_id": "1998",
+   "doc_id": "pg1998",
+   "rel_path": "pg1998.txt",
+   "title": "Thus Spake Zarathustra: A Book for All and None",
+   "author": "Nietzsche, Friedrich Wilhelm, 1844-1900; Common, Thomas, 1850-1919 [Translator]",
+   "language": "English",
+   "bytes": 647317,
+   "sha256": "ca418b50c68c260a85c5f50492f4bb3b58515cc4491df03eac551cfb50d5b66c"
+  },
+  {
+   "ebook_id": "24469",
+   "doc_id": "pg24469",
+   "rel_path": "pg24469.txt",
+   "title": "The Supplies for the Confederate Army,\nhow they were obtained in Europe and how paid for.",
+   "author": "Huse, Caleb, 1831-1905",
+   "language": "English",
+   "bytes": 66987,
+   "sha256": "2c9b20f2ea76a15cf3beab89ac7727b93d0491fd488a07040e2d835b719f006a"
+  },
+  {
+   "ebook_id": "19415",
+   "doc_id": "pg19415",
+   "rel_path": "pg19415.txt",
+   "title": "Libraries in the Medieval and Renaissance Periods\nThe Rede Lecture Delivered June 13, 1894",
+   "author": "Clark, John Willis, 1833-1910",
+   "language": "English",
+   "bytes": 56379,
+   "sha256": "ceb0756dca6a3da6ec4f520ee8fc3ea46c17c72b0633f35d7086824f5bfeca06"
+  },
+  {
+   "ebook_id": "29300",
+   "doc_id": "pg29300",
+   "rel_path": "pg29300.txt",
+   "title": "Rodney, the Partisan",
+   "author": "Castlemon, Harry, 1842-1915",
+   "language": "English",
+   "bytes": 437152,
+   "sha256": "edb7cc4ad9c26bd9816b0abd3d47d875603701c36019bd4633813ab57562154f"
+  },
+  {
+   "ebook_id": "17330",
+   "doc_id": "pg17330",
+   "rel_path": "pg17330.txt",
+   "title": "History of Egypt From 330 B.C. To the Present Time, Volume 10 (of 12)",
+   "author": "Rappoport, A. S. (Angelo Solomon), 1871-1950",
+   "language": "English",
+   "bytes": 498928,
+   "sha256": "d238bc3138441df982e2c53f6999e8ec83245f361c1ca80688779b14653301ea"
+  },
+  {
+   "ebook_id": "21003",
+   "doc_id": "pg21003",
+   "rel_path": "pg21003.txt",
+   "title": "Bell's Cathedrals: The Cathedral Church of Ely\nA History and Description of the Building with a Short Account of the Monastery and of the See",
+   "author": "Sweeting, W. D. (Walter Debenham), 1839-1913",
+   "language": "English",
+   "bytes": 248939,
+   "sha256": "4ae43a55b565c9f45adb5ce98e20d3eca5cc9735e120e925c7663473dd5d1192"
+  },
+  {
+   "ebook_id": "14368",
+   "doc_id": "pg14368",
+   "rel_path": "pg14368.txt",
+   "title": "Hebraic Literature; Translations from the Talmud, Midrashim and Kabbala",
+   "author": "Harris, Maurice H. (Maurice Henry), 1859-1930 [Editor]",
+   "language": "English",
+   "bytes": 830138,
+   "sha256": "d728a57085bee23793b5db2306d540a0f1eb1164bdce182d5739d5db96009318"
+  },
+  {
+   "ebook_id": "26861",
+   "doc_id": "pg26861",
+   "rel_path": "pg26861.txt",
+   "title": "The Temple of Nature; or, the Origin of Society: A Poem, with Philosophical Notes",
+   "author": "Darwin, Erasmus, 1731-1802",
+   "language": "English",
+   "bytes": 484293,
+   "sha256": "caefb755fe61c01734f510e8000f67ef4ecadf9367b009d1f434c98e4dda3a4c"
+  },
+  {
+   "ebook_id": "17548",
+   "doc_id": "pg17548",
+   "rel_path": "pg17548.txt",
+   "title": "Letters Concerning Poetical Translations\nAnd Virgil's and Milton's Arts of Verse, &c.",
+   "author": "Benson, William, 1682-1754",
+   "language": "English",
+   "bytes": 100586,
+   "sha256": "9f2ee938e83fceb211e98887f124e6f2b5851b86790512eab90fbb355df47bd2"
+  },
+  {
+   "ebook_id": "22106",
+   "doc_id": "pg22106",
+   "rel_path": "pg22106.txt",
+   "title": "John Knox",
+   "author": "Innes, A. Taylor (Alexander Taylor), 1833-1912",
+   "language": "English",
+   "bytes": 290520,
+   "sha256": "0270c263c3014ee9be1a3a4787ea965e7b46469a4dba9e8a88b2251d2af5f1e8"
+  },
+  {
+   "ebook_id": "15333",
+   "doc_id": "pg15333",
+   "rel_path": "pg15333.txt",
+   "title": "The Confessions of Nat Turner\nThe Leader of the Late Insurrections in Southampton, Va. As Fully and Voluntarily Made to Thomas R. Gray, in the Prison Where He Was Confined, and Acknowledged by Him to be Such when Read Before the Court of Southampton; With the Certificate, Under Seal of the Court Convened at Jerusalem, Nov. 5, 1831, For His Trial. Also, an Authentic Account of the Whole Insurrection.",
+   "author": "Turner, Nat, 1800?-1831; Gray, Thomas R. [Compiler]",
+   "language": "English",
+   "bytes": 51508,
+   "sha256": "097193ee961d9c1d0dc0040ec5ee1d42d6ce4df27f12ceb8a7691b69e1463564"
+  },
+  {
+   "ebook_id": "27884",
+   "doc_id": "pg27884",
+   "rel_path": "pg27884.txt",
+   "title": "Niels Klim's journey under the ground\nbeing a narrative of his wonderful descent to the subterranean lands; together with an account of the sensible animals and trees inhabiting the planet Nazar and the firmament.",
+   "author": "Holberg, Ludvig, 1684-1754; Gierlow, John [Translator]",
+   "language": "English",
+   "bytes": 208813,
+   "sha256": "1ed10441ef3902271bdba3e3d68e0d15fe7cc85c4e7ede3d2689c2de7463c668"
+  },
+  {
+   "ebook_id": "23250",
+   "doc_id": "pg23250",
+   "rel_path": "pg23250.txt",
+   "title": "The Skeleton On Round Island\nFrom \"Mackinac And Lake Stories\", 1899",
+   "author": "Catherwood, Mary Hartwell, 1847-1902",
+   "language": "English",
+   "bytes": 20483,
+   "sha256": "ff08df719843a2f04efd359be94aa1a218fc8551cd176e9336dd77b7bf468c05"
+  },
+  {
+   "ebook_id": "10832",
+   "doc_id": "pg10832",
+   "rel_path": "pg10832.txt",
+   "title": "Carnacki, the Ghost Finder",
+   "author": "Hodgson, William Hope, 1877-1918",
+   "language": "English",
+   "bytes": 288979,
+   "sha256": "eee6b8e3cb97b42409f54fed9e3ef58828a3b6c653ded8bb8c9430bf4b2f7cc1"
+  },
+  {
+   "ebook_id": "16216",
+   "doc_id": "pg16216",
+   "rel_path": "pg16216.txt",
+   "title": "The American Missionary \u2014 Volume 50, No. 08, August, 1896",
+   "author": "Various",
+   "language": "English",
+   "bytes": 105496,
+   "sha256": "680ee4d87c9e94afa527ccbe71e2ff7bd7d0566c6e7d286eb733a07bd5743724"
+  },
+  {
+   "ebook_id": "22759",
+   "doc_id": "pg22759",
+   "rel_path": "pg22759.txt",
+   "title": "The English at the North Pole\nPart I of the Adventures of Captain Hatteras",
+   "author": "Verne, Jules, 1828-1905",
+   "language": "English",
+   "bytes": 373499,
+   "sha256": "f0ee091d99b468a8d448acb98f0d4b610872eb0f9ea48cdef869d3c856b65ccb"
+  },
+  {
+   "ebook_id": "20652",
+   "doc_id": "pg20652",
+   "rel_path": "pg20652.txt",
+   "title": "Ring O' Roses: A Nursery Rhyme Picture Book",
+   "author": "Brooke, L. Leslie (Leonard Leslie), 1862-1940 [Illustrator]",
+   "language": "English",
+   "bytes": 6624,
+   "sha256": "61048f303dcc3c8135b3b2fdd854997c25ba7c0adea5e1d25ae2246d7136b073"
+  },
+  {
+   "ebook_id": "29147",
+   "doc_id": "pg29147",
+   "rel_path": "pg29147.txt",
+   "title": "Educational Work of the Boy Scouts",
+   "author": "Barclay, Lorne W. (Lorne Webster), 1885-1970",
+   "language": "English",
+   "bytes": 23415,
+   "sha256": "8e4446634fea0872c3ec70a0d0d1fd01b7143a904a02e7c1a18c2057283dba12"
+  },
+  {
+   "ebook_id": "13015",
+   "doc_id": "pg13015",
+   "rel_path": "pg13015.txt",
+   "title": "Tales of Old Japan",
+   "author": "Redesdale, Algernon Bertram Freeman-Mitford, Baron, 1837-1916",
+   "language": "English",
+   "bytes": 754287,
+   "sha256": "7cd71e507bc6fe4da6d1b6ba0885ab9366a835f3c60c337a763fcb62025c1236"
+  },
+  {
+   "ebook_id": "29674",
+   "doc_id": "pg29674",
+   "rel_path": "pg29674.txt",
+   "title": "Higher Education and Business Standards",
+   "author": "Hotchkiss, Willard E. (Willard Eugene), 1874-",
+   "language": "English",
+   "bytes": 76312,
+   "sha256": "eaf6e2c81baf552761d13ed33de0f74b1ed7a1d74bbbdc28a57b206e26e0262a"
+  },
+  {
+   "ebook_id": "11569",
+   "doc_id": "pg11569",
+   "rel_path": "pg11569.txt",
+   "title": "The Mirror of Literature, Amusement, and Instruction. Volume 19, No. 547, May 19, 1832",
+   "author": "Various",
+   "language": "English",
+   "bytes": 73588,
+   "sha256": "7959ce77f16994073329d1b8827fea7d35c480eab98f1ab7dde868e0c37aec46"
+  },
+  {
+   "ebook_id": "20734",
+   "doc_id": "pg20734",
+   "rel_path": "pg20734.txt",
+   "title": "Roman Antiquities, and Ancient Mythology\nFor Classical Schools (2nd ed)",
+   "author": "Dillaway, Charles K. (Charles Knapp), 1804-1889",
+   "language": "English",
+   "bytes": 319144,
+   "sha256": "f0a381b1d041b3a2f7a8437d0c132e4ec35c69637647629cee841a1114c45fae"
+  },
+  {
+   "ebook_id": "23100",
+   "doc_id": "pg23100",
+   "rel_path": "pg23100.txt",
+   "title": "A Budget of Paradoxes, Volume I",
+   "author": "De Morgan, Augustus, 1806-1871; Smith, David Eugene, 1860-1944 [Editor]",
+   "language": "English",
+   "bytes": 868079,
+   "sha256": "d880febdf423e144946c691df05e5bdfc1b5b56e07178ca46fb49f8ea113414f"
+  },
+  {
+   "ebook_id": "1325",
+   "doc_id": "pg1325",
+   "rel_path": "pg1325.txt",
+   "title": "Twenty Years at Hull House; with Autobiographical Notes",
+   "author": "Addams, Jane, 1860-1935",
+   "language": "English",
+   "bytes": 621189,
+   "sha256": "b33e71ecd602326b758736a3b8cbad00edce0c850d4a9998db057e77628a4198"
+  },
+  {
+   "ebook_id": "15618",
+   "doc_id": "pg15618",
+   "rel_path": "pg15618.txt",
+   "title": "The Loving Ballad of Lord Bateman",
+   "author": "Dickens, Charles, 1812-1870; Thackeray, William Makepeace, 1811-1863; Cruikshank, George, 1792-1878 [Illustrator]",
+   "language": "English",
+   "bytes": 17803,
+   "sha256": "87240c7c2a72ba80540875368c2e95c107b8ffecb2aa6e564d37809c4d7bb6c4"
+  },
+  {
+   "ebook_id": "26790",
+   "doc_id": "pg26790",
+   "rel_path": "pg26790.txt",
+   "title": "The Brother Avenged, and Other Ballads",
+   "author": "Borrow, George, 1803-1881 [Translator]; Wise, Thomas James, 1859-1937 [Editor]",
+   "language": "English",
+   "bytes": 16533,
+   "sha256": "d7e6d1da88a033e797133efd1e1f4b4f36c2b6c86c80b263821edadabb550b93"
+  },
+  {
+   "ebook_id": "10072",
+   "doc_id": "pg10072",
+   "rel_path": "pg10072.txt",
+   "title": "English Housewifry\nExemplified in above Four Hundred and Fifty Receipts Giving Directions for most Parts of Cookery",
+   "author": "Moxon, Elizabeth",
+   "language": "English",
+   "bytes": 329534,
+   "sha256": "ce1fc9e07bbc16be1e1e0ef18aed33846e76b7332284de4d8aea2d2ea8635127"
+  },
+  {
+   "ebook_id": "18218",
+   "doc_id": "pg18218",
+   "rel_path": "pg18218.txt",
+   "title": "The Works of the Right Honourable Edmund Burke, Vol. 11 (of 12)",
+   "author": "Burke, Edmund, 1729-1797",
+   "language": "English",
+   "bytes": 744180,
+   "sha256": "7ba5546d7334005826f7e0e955134a4383ea3c8aedcb4482e0fc5ddc68aa7e43"
+  },
+  {
+   "ebook_id": "19420",
+   "doc_id": "pg19420",
+   "rel_path": "pg19420.txt",
+   "title": "Bell's Cathedrals: The Cathedral Church of York\nA Description of Its Fabric and A Brief History of the Archi-Episcopal See",
+   "author": "Clutton-Brock, A. (Arthur), 1868-1924",
+   "language": "English",
+   "bytes": 297441,
+   "sha256": "f9c8cc73591be67b09b4f660b7c3c8effea5af0cd8f2ded44d7676421b0f32bf"
+  },
+  {
+   "ebook_id": "22306",
+   "doc_id": "pg22306",
+   "rel_path": "pg22306.txt",
+   "title": "Human Traits and their Social Significance",
+   "author": "Edman, Irwin, 1896-1954",
+   "language": "English",
+   "bytes": 999147,
+   "sha256": "d7053b22a904d6db9edd6bac7ea9550535c3eacd65cce7c0e73541b117df7242"
+  },
+  {
+   "ebook_id": "24959",
+   "doc_id": "pg24959",
+   "rel_path": "pg24959.txt",
+   "title": "Working With the Working Woman",
+   "author": "Parker, Cornelia Stratton, 1885-1972",
+   "language": "English",
+   "bytes": 382214,
+   "sha256": "dcc7b3281f1fd2dd7d308be76bdeb9569a30329173cf8aa18d801a885d6c44a9"
+  },
+  {
+   "ebook_id": "18807",
+   "doc_id": "pg18807",
+   "rel_path": "pg18807.txt",
+   "title": "He Walked Around the Horses",
+   "author": "Piper, H. Beam, 1904-1964; Cartier, Edd, 1914-2008 [Illustrator]",
+   "language": "English",
+   "bytes": 46187,
+   "sha256": "a31150cd1cf286d7d93f64a70c89e7589bd306c04db7848e9aa938341c40e986"
+  },
+  {
+   "ebook_id": "19185",
+   "doc_id": "pg19185",
+   "rel_path": "pg19185.txt",
+   "title": "Santa Teresa: An Appreciation\nWith Some of the Best Passages of the Saint's Writings",
+   "author": "Whyte, Alexander, 1836-1921; Teresa, of Avila, Saint, 1515-1582",
+   "language": "English",
+   "bytes": 111519,
+   "sha256": "e916e9d453b3afd3203025ebe144383bfb239d73d94d1378acfdac2263e0fcf8"
+  },
+  {
+   "ebook_id": "14726",
+   "doc_id": "pg14726",
+   "rel_path": "pg14726.txt",
+   "title": "The Elder Eddas of Saemund Sigfusson; and the Younger Eddas of Snorre Sturleson",
+   "author": "S\u00e6mundur fr\u00f3\u00f0i, 1056-1133; Snorri Sturluson, 1179?-1241; Blackwell, Joseph Andrew, 1798-1886 [Translator]; Thorpe, Benjamin, 1782-1870 [Translator]",
+   "language": "English",
+   "bytes": 494506,
+   "sha256": "3dd3136eab88f5a62d184f78afb65f3798dc4340952231bae3f41800c0af9a89"
+  },
+  {
+   "ebook_id": "13460",
+   "doc_id": "pg13460",
+   "rel_path": "pg13460.txt",
+   "title": "How to become like Christ",
+   "author": "Dods, Marcus, 1834-1909",
+   "language": "English",
+   "bytes": 92170,
+   "sha256": "40163ec1a0a88004578c22332303e5ca947f097888fde72d375e3fc3cc68cab5"
+  },
+  {
+   "ebook_id": "16296",
+   "doc_id": "pg16296",
+   "rel_path": "pg16296.txt",
+   "title": "Sketches From My Life\nBy The Late Admiral Hobart Pasha",
+   "author": "Hobart-Hampden, Augustus Charles, 1822-1886",
+   "language": "English",
+   "bytes": 341349,
+   "sha256": "f2427a17077d4ee2a774234c38a9bb2dceb04419f38f45b23607612a53e2d71f"
+  },
+  {
+   "ebook_id": "18594",
+   "doc_id": "pg18594",
+   "rel_path": "pg18594.txt",
+   "title": "The Life of George Washington, Vol. 4\nCommander in Chief of the American Forces During the War\nwhich Established the Independence of his Country and First\nPresident of the United States",
+   "author": "Marshall, John, 1755-1835",
+   "language": "English",
+   "bytes": 745626,
+   "sha256": "a8645636461731a3da9751b14c1c6c5d604b9fa14697258204a46e1eb8d00135"
+  },
+  {
+   "ebook_id": "205",
+   "doc_id": "pg205",
+   "rel_path": "pg205.txt",
+   "title": "Walden, and On The Duty Of Civil Disobedience",
+   "author": "Thoreau, Henry David, 1817-1862",
+   "language": "English",
+   "bytes": 637837,
+   "sha256": "4d3b0d14c7941f0458042dcb8cc6223939372bcf47426b54f4a465f583550bcf"
+  },
+  {
+   "ebook_id": "26159",
+   "doc_id": "pg26159",
+   "rel_path": "pg26159.txt",
+   "title": "Past and Present\nThomas Carlyle's Collected Works, Vol. XIII.",
+   "author": "Carlyle, Thomas, 1795-1881",
+   "language": "English",
+   "bytes": 646417,
+   "sha256": "6fe64362d7eb1d158bc7892af265abfa480bf096a3164778d5208401ff09df80"
+  },
+  {
+   "ebook_id": "23185",
+   "doc_id": "pg23185",
+   "rel_path": "pg23185.txt",
+   "title": "The Glory of Ippling",
+   "author": "Urban, Helen M.",
+   "language": "English",
+   "bytes": 28238,
+   "sha256": "cd39d39cb56e2cc2e69484070cfa6b9c79e2f73d2f05642a16dffc37755464d4"
+  },
+  {
+   "ebook_id": "19824",
+   "doc_id": "pg19824",
+   "rel_path": "pg19824.txt",
+   "title": "Horses nine",
+   "author": "Ford, Sewell, 1868-1946",
+   "language": "English",
+   "bytes": 203239,
+   "sha256": "ab69bcce28ff8bfe8ae46edcb810d0ecfa0291046902defc805771d67cc16bd8"
+  },
+  {
+   "ebook_id": "11754",
+   "doc_id": "pg11754",
+   "rel_path": "pg11754.txt",
+   "title": "Forty Years in South China: The Life of Rev. John Van Nest Talmage, D.D.",
+   "author": "Fagg, John Gerardus, 1860-1917",
+   "language": "English",
+   "bytes": 322052,
+   "sha256": "e1ce041134bff8907e201e6dd6d6664df94418938925123a887fd97d3d55beae"
+  },
+  {
+   "ebook_id": "15271",
+   "doc_id": "pg15271",
+   "rel_path": "pg15271.txt",
+   "title": "Traditions of Lancashire, Volume 1",
+   "author": "Roby, John, 1793-1850",
+   "language": "English",
+   "bytes": 1140152,
+   "sha256": "4455a5e15fc272da41702373a8547c1cbb7b095262c78324cf4570a366a9990c"
+  },
+  {
+   "ebook_id": "26781",
+   "doc_id": "pg26781",
+   "rel_path": "pg26781.txt",
+   "title": "Letters on the Nicobar islands, their natural productions, and the manners, customs, and superstitions of the natives\nwith an account of an attempt made by the Church of the\nUnited Brethren, to convert them to Christianity",
+   "author": "Haensel, Johann Gottfried; Latrobe, Christian Ignatius, 1758-1836 [Editor]",
+   "language": "English",
+   "bytes": 90914,
+   "sha256": "acf4a687320af8462042ed0152eb90fbce85afa0dc49231b5422546d010f09c3"
+  },
+  {
+   "ebook_id": "29649",
+   "doc_id": "pg29649",
+   "rel_path": "pg29649.txt",
+   "title": "The Serpent Knight, and Other Ballads",
+   "author": "Borrow, George, 1803-1881; Wise, Thomas James, 1859-1937 [Editor]",
+   "language": "English",
+   "bytes": 18266,
+   "sha256": "8816737b5a1bd658e421a9cad7baf37d47d273e05e385c5db7b51a9fbae19fd4"
+  },
+  {
+   "ebook_id": "15644",
+   "doc_id": "pg15644",
+   "rel_path": "pg15644.txt",
+   "title": "Thirteen months in the Rebel Army",
+   "author": "Stevenson, William G.",
+   "language": "English",
+   "bytes": 243756,
+   "sha256": "c36bcbc51edc533a9f72ed08ad1e746fbc429f2798aa03363e4a7ef8c12c22e1"
+  },
+  {
+   "ebook_id": "228",
+   "doc_id": "pg228",
+   "rel_path": "pg228.txt",
+   "title": "The Aeneid",
+   "author": "Virgil, 71 BCE-20 BCE; Dryden, John, 1631-1700 [Translator]",
+   "language": "English",
+   "bytes": 712487,
+   "sha256": "2c908347c95ed45ded361471683912b0b4a1908ab39ce7fa24bb529f6a6246d1"
+  },
+  {
+   "ebook_id": "26004",
+   "doc_id": "pg26004",
+   "rel_path": "pg26004.txt",
+   "title": "The Philippine Islands, 1493-1898 \u2014 Volume 27 of 55\n1636-37\nExplorations by Early Navigators, Descriptions of the Islands and Their Peoples, Their History and Records of the Catholic Missions, as Related in Contemporaneous Books and Manuscripts, Showing the Political, Economic, Commercial and Religious Conditions of Those Islands from Their Earliest Relations with European Nations to the Close of the Nineteenth Century",
+   "author": "Blair, Emma Helen, 1851-1911 [Editor]; Bourne, Edward Gaylord, 1860-1908 [Commentator]; Robertson, James Alexander, 1873-1939 [Translator]",
+   "language": "English",
+   "bytes": 567743,
+   "sha256": "c6bde8039fd6c39b9f641196951f5c1433c44f30958cafe6caaf47814d59e8d3"
+  },
+  {
+   "ebook_id": "20500",
+   "doc_id": "pg20500",
+   "rel_path": "pg20500.txt",
+   "title": "A Short History of Greek Philosophy",
+   "author": "Marshall, J. (John), 1845-1915",
+   "language": "English",
+   "bytes": 356964,
+   "sha256": "61ba298e375fa42a77ffcf2360d05108c562e0ba69a10cf9c0e17441297b1ad1"
+  },
+  {
+   "ebook_id": "27353",
+   "doc_id": "pg27353",
+   "rel_path": "pg27353.txt",
+   "title": "Indian Conjuring",
+   "author": "Branson, L. H. (Lionel Hugh), 1879-1946",
+   "language": "English",
+   "bytes": 81451,
+   "sha256": "f4b9f704328414de9ccd27c84c42eeb7e06d9c577a5eca7cce435cefb90d08ee"
+  },
+  {
+   "ebook_id": "19328",
+   "doc_id": "pg19328",
+   "rel_path": "pg19328.txt",
+   "title": "The Sea-Kings of Crete",
+   "author": "Baikie, James, 1866-1931",
+   "language": "English",
+   "bytes": 429508,
+   "sha256": "9345788b66d61fe2e744d065e24343e7dcb0127c575618f7e38b86a2513dad84"
+  },
+  {
+   "ebook_id": "22900",
+   "doc_id": "pg22900",
+   "rel_path": "pg22900.txt",
+   "title": "Erasmus and the Age of Reformation",
+   "author": "Huizinga, Johan, 1872-1945; Clark, G. N. (George Norman), Sir, 1890-1979 [Author of introduction, etc.]",
+   "language": "English",
+   "bytes": 573829,
+   "sha256": "85dff889cd7c671a41a6151eabf9bbd5ee2410384d4ca6bb28abf80160ec3881"
+  },
+  {
+   "ebook_id": "29205",
+   "doc_id": "pg29205",
+   "rel_path": "pg29205.txt",
+   "title": "Grove of the Unborn",
+   "author": "Venable, Lyn",
+   "language": "English",
+   "bytes": 24344,
+   "sha256": "649a8cd6b093d57a964ceb31b9869dc45598d24504a5e790a840a7a19dde708c"
+  },
+  {
+   "ebook_id": "29912",
+   "doc_id": "pg29912",
+   "rel_path": "pg29912.txt",
+   "title": "The Social Principles of Jesus",
+   "author": "Rauschenbusch, Walter, 1861-1918",
+   "language": "English",
+   "bytes": 348853,
+   "sha256": "6c901701217efa5606195956977001c9a8e35994dc86696934d208ac45df0df1"
+  },
+  {
+   "ebook_id": "19238",
+   "doc_id": "pg19238",
+   "rel_path": "pg19238.txt",
+   "title": "Foundations of World Unity",
+   "author": "\u02bbAbdu'l-Bah\u00e1, 1844-1921",
+   "language": "English",
+   "bytes": 267505,
+   "sha256": "005de34307665bae560424f7e2500d3caeda97177d8b130a5ddc38a2431b2700"
+  },
+  {
+   "ebook_id": "24965",
+   "doc_id": "pg24965",
+   "rel_path": "pg24965.txt",
+   "title": "The Deadly Daughters",
+   "author": "Marks, Winston K. (Winston Kinney), 1915-1979; Novick, Irving H., 1916-2004 [Illustrator]",
+   "language": "English",
+   "bytes": 20937,
+   "sha256": "962ccdb7624e7b915c2995d6774ac5016b4a26b630f32f53178144f25409ac69"
+  },
+  {
+   "ebook_id": "17926",
+   "doc_id": "pg17926",
+   "rel_path": "pg17926.txt",
+   "title": "Fians, Fairies and Picts",
+   "author": "MacRitchie, David, 1851-1925",
+   "language": "English",
+   "bytes": 115127,
+   "sha256": "ddf8bd3ce48a92b7e01ea33ec9b33672f8d2ec3697e6c485e71b8bb103054d42"
+  },
+  {
+   "ebook_id": "29240",
+   "doc_id": "pg29240",
+   "rel_path": "pg29240.txt",
+   "title": "Be It Ever Thus",
+   "author": "Williams, Robert Moore, 1907-1977",
+   "language": "English",
+   "bytes": 27006,
+   "sha256": "16b7ed4f7d970fa376f9548bff6d07a6db79f14f46c9dd551aee6a8d7076c249"
+  },
+  {
+   "ebook_id": "24530",
+   "doc_id": "pg24530",
+   "rel_path": "pg24530.txt",
+   "title": "On the Tree Top",
+   "author": "Bates, Clara Doty, 1838-1895; Curtis, Jessie [Illustrator]; Merrill, Frank T., 1848-1923 [Illustrator]",
+   "language": "English",
+   "bytes": 123335,
+   "sha256": "d5350d9c10f0c73fb44c1229b72b175bcbcdee692c870a91508a134740d3869a"
+  },
+  {
+   "ebook_id": "1838",
+   "doc_id": "pg1838",
+   "rel_path": "pg1838.txt",
+   "title": "A New Voyage to Carolina\nContaining the exact description and natural history of that country; together with the present state thereof; and a journal of a thousand miles, travel'd thro' several nations of Indians; giving a particular account of their customs, manners, etc.",
+   "author": "Lawson, John, 1674-1711",
+   "language": "English",
+   "bytes": 623637,
+   "sha256": "0522e6035cb87d54c77cd3537d6140d8cd892a4fce9076d0928d2cbaa933d968"
+  },
+  {
+   "ebook_id": "18977",
+   "doc_id": "pg18977",
+   "rel_path": "pg18977.txt",
+   "title": "The Continental Monthly, Vol. 1, No. 1, January 1862\nDevoted to Literature and National Policy",
+   "author": "Various",
+   "language": "English",
+   "bytes": 436514,
+   "sha256": "f87c31be4a9718c53f3e27f03ed18d45905e46cf68a3973d3f2936cc65541632"
+  },
+  {
+   "ebook_id": "28885",
+   "doc_id": "pg28885",
+   "rel_path": "pg28885.txt",
+   "title": "Alice's Adventures in Wonderland\nIllustrated by Arthur Rackham. With a Proem by Austin Dobson",
+   "author": "Carroll, Lewis, 1832-1898; Dobson, Austin, 1840-1921 [Contributor]; Rackham, Arthur, 1867-1939 [Illustrator]",
+   "language": "English",
+   "bytes": 153843,
+   "sha256": "9f3e77b5312b16fbea287c2db17c89bb6623e401f8467ea8302f408221c52081"
+  },
+  {
+   "ebook_id": "1281",
+   "doc_id": "pg1281",
+   "rel_path": "pg1281.txt",
+   "title": "Tom Swift and His Aerial Warship; Or, The Naval Terror of the Seas",
+   "author": "Appleton, Victor",
+   "language": "English",
+   "bytes": 242638,
+   "sha256": "e824926567bc2852936636b0ed552c68339b0c9fdc0f99860e16a24a78af1c0a"
+  },
+  {
+   "ebook_id": "24643",
+   "doc_id": "pg24643",
+   "rel_path": "pg24643.txt",
+   "title": "A Treatise on the Art of Dancing",
+   "author": "Gallini, Giovanni-Andrea, 1728-1805",
+   "language": "English",
+   "bytes": 204951,
+   "sha256": "7b3ec13cd24e7520be35d866c4b8efaa2433254356d43adb6bff0f85c28bd11a"
+  },
+  {
+   "ebook_id": "29493",
+   "doc_id": "pg29493",
+   "rel_path": "pg29493.txt",
+   "title": "Government Ownership of Railroads, and War Taxation",
+   "author": "Kahn, Otto H., 1867-1934",
+   "language": "English",
+   "bytes": 38397,
+   "sha256": "977dd18a6e4623627747e66f2588e1e8253813a9785c66b454accf2c8b26c852"
+  },
+  {
+   "ebook_id": "20926",
+   "doc_id": "pg20926",
+   "rel_path": "pg20926.txt",
+   "title": "The Register of Ratlinghope",
+   "author": "Fletcher, W. G. D. (William George Dimock), 1851-1935 [Editor]",
+   "language": "English",
+   "bytes": 49177,
+   "sha256": "f4dc74314c76041fd7f57d18f5993cba8a50e83c893949ba5aa454bfe3c1fa21"
+  },
+  {
+   "ebook_id": "14749",
+   "doc_id": "pg14749",
+   "rel_path": "pg14749.txt",
+   "title": "The high deeds of Finn, and other bardic romances of ancient Ireland",
+   "author": "Rolleston, T. W. (Thomas William), 1857-1920; Brooke, Stopford A. (Stopford Augustus), 1832-1916 [Author of introduction, etc.]; Reid, Stephen, 1873-1948 [Illustrator]",
+   "language": "English",
+   "bytes": 382942,
+   "sha256": "393394341bab882dda22e6376b12fbc076abfcdfa06cdeb9ab2d22f4704255a5"
+  },
+  {
+   "ebook_id": "14052",
+   "doc_id": "pg14052",
+   "rel_path": "pg14052.txt",
+   "title": "Rousseau (Volume 1 and 2)",
+   "author": "Morley, John, 1838-1923",
+   "language": "English",
+   "bytes": 1100109,
+   "sha256": "f7100cd565b9c4a43a9757052eba222b4673bcdf843dd3c7e0e5daab81d7aa31"
+  },
+  {
+   "ebook_id": "17274",
+   "doc_id": "pg17274",
+   "rel_path": "pg17274.txt",
+   "title": "The Investment of Influence: A Study of Social Sympathy and Service",
+   "author": "Hillis, Newell Dwight, 1858-1929",
+   "language": "English",
+   "bytes": 333828,
+   "sha256": "772f1b11bccdaf104d93b1472f3df839b3cf6ee4ebd80fd1da517f509f6c34ab"
+  },
+  {
+   "ebook_id": "28725",
+   "doc_id": "pg28725",
+   "rel_path": "pg28725.txt",
+   "title": "Harding's luck",
+   "author": "Nesbit, E. (Edith), 1858-1924; Millar, H. R. (Harold Robert), 1869-1942 [Illustrator]",
+   "language": "English",
+   "bytes": 373184,
+   "sha256": "38fab69a1a74da99c30a6f195c39f087782b8c5ecf86d8e745483d8339b21d10"
+  },
+  {
+   "ebook_id": "17433",
+   "doc_id": "pg17433",
+   "rel_path": "pg17433.txt",
+   "title": "Arkansas Governors and United States Senators",
+   "author": "Ferguson, John L. (John Lewis), 1926-2006",
+   "language": "English",
+   "bytes": 30381,
+   "sha256": "38567a0659ce25b6ce44b7d7b0ba3b2cb81c6e13da7d4d25bb585e2edd8dbb51"
+  },
+  {
+   "ebook_id": "12652",
+   "doc_id": "pg12652",
+   "rel_path": "pg12652.txt",
+   "title": "George Washington, Volume I",
+   "author": "Lodge, Henry Cabot, 1850-1924",
+   "language": "English",
+   "bytes": 619018,
+   "sha256": "c56a806ae9b5d53cb63b4be462da3c4d0b9fa6d5255fe5fe0a6452d6b0de8149"
+  },
+  {
+   "ebook_id": "17115",
+   "doc_id": "pg17115",
+   "rel_path": "pg17115.txt",
+   "title": "Fruits of Toil in the London Missionary Society",
+   "author": "London Missionary Society [Editor]",
+   "language": "English",
+   "bytes": 129764,
+   "sha256": "798b07bf50fffc34b7751d25fdda3ea24dc21e84e580e9936d97489a3fcc03ff"
+  },
+  {
+   "ebook_id": "26980",
+   "doc_id": "pg26980",
+   "rel_path": "pg26980.txt",
+   "title": "Frank H. Nelson of Cincinnati",
+   "author": "Herrick, Warren Crocker, 1898-",
+   "language": "English",
+   "bytes": 209258,
+   "sha256": "8e51c710aebc04ffddadd618a3a778430147b95ef782dde1ea436e4a39b79207"
+  },
+  {
+   "ebook_id": "23308",
+   "doc_id": "pg23308",
+   "rel_path": "pg23308.txt",
+   "title": "The White Feather Hex",
+   "author": "Peterson, Don",
+   "language": "English",
+   "bytes": 27542,
+   "sha256": "0680226e5e2422097672af77abf7fdb51052ecdbff084824107d2361bb60ed95"
+  },
+  {
+   "ebook_id": "14657",
+   "doc_id": "pg14657",
+   "rel_path": "pg14657.txt",
+   "title": "Philo-Jud\u00e6us of Alexandria",
+   "author": "Bentwich, Norman, 1883-1971",
+   "language": "English",
+   "bytes": 405277,
+   "sha256": "05b24c06c614070757158f3e8fb9acf582c208213e381e347cba26da0d07c805"
+  },
+  {
+   "ebook_id": "15888",
+   "doc_id": "pg15888",
+   "rel_path": "pg15888.txt",
+   "title": "The Unwritten Literature of the Hopi",
+   "author": "Lockett, Hattie Greene, 1880-1962",
+   "language": "English",
+   "bytes": 175071,
+   "sha256": "87f4ff02b73b3fe075f87f584c5696ffc62881de5a96cce9b01648fb5382bb83"
+  },
+  {
+   "ebook_id": "12380",
+   "doc_id": "pg12380",
+   "rel_path": "pg12380.txt",
+   "title": "Two Thousand Miles on an Automobile\nBeing a Desultory Narrative of a Trip Through New England, New York, Canada, and the West, By \"Chauffeur\"",
+   "author": "Eddy, Arthur Jerome, 1859-1920",
+   "language": "English",
+   "bytes": 448409,
+   "sha256": "b09f01aaf826b5c7110bf6dd895a4f0981d9e54f48691c5543b6147fc53893c8"
+  },
+  {
+   "ebook_id": "2649",
+   "doc_id": "pg2649",
+   "rel_path": "pg2649.txt",
+   "title": "Captains of the Civil War: A Chronicle of the Blue and the Gray",
+   "author": "Wood, William, 1864-1947",
+   "language": "English",
+   "bytes": 526944,
+   "sha256": "d7716a9b773e98eca79ad3811f292880b293db2f7386c875179c55d2d1f7f491"
+  },
+  {
+   "ebook_id": "15768",
+   "doc_id": "pg15768",
+   "rel_path": "pg15768.txt",
+   "title": "The Gist of Swedenborg",
+   "author": "Swedenborg, Emanuel, 1688-1772; Smyth, Julian Kennedy, 1856-1921 [Editor]; Wunsch, William F. (William Frederic), 1882-1969 [Editor]",
+   "language": "English",
+   "bytes": 91568,
+   "sha256": "86ea0aaefd26f6c39e832adbb360fc5f1b12fa40153af23e521ffb4d98e798ea"
+  },
+  {
+   "ebook_id": "2631",
+   "doc_id": "pg2631",
+   "rel_path": "pg2631.txt",
+   "title": "Mr. Gladstone and Genesis\nEssay #5 from \"Science and Hebrew Tradition\"",
+   "author": "Huxley, Thomas Henry, 1825-1895",
+   "language": "English",
+   "bytes": 55185,
+   "sha256": "5a8568a8d6e1ec3c190be56dc22e53587e4ead6b8a716ca3e39ee9c05af77e75"
+  },
+  {
+   "ebook_id": "14860",
+   "doc_id": "pg14860",
+   "rel_path": "pg14860.txt",
+   "title": "The Journal of Sir Walter Scott\nFrom the Original Manuscript at Abbotsford",
+   "author": "Scott, Walter, 1771-1832; Douglas, David, 1823-1916 [Editor]",
+   "language": "English",
+   "bytes": 1864607,
+   "sha256": "c07ab8518e47132cfc3ccc75c53f29581f7f499cc026fdd66e169fe7e90fe80e"
+  },
+  {
+   "ebook_id": "17203",
+   "doc_id": "pg17203",
+   "rel_path": "pg17203.txt",
+   "title": "Witchcraft and Devil Lore in the Channel Islands\nTranscripts from the Official Records of the Guernsey Royal Court, with an English Translation and Historical Introduction",
+   "author": "Pitts, John Linwood, 1836-1917",
+   "language": "English",
+   "bytes": 116031,
+   "sha256": "8a6fef5d6a321201baf4cc6761d2a7ea65049ab3fb2797ff99dbdb65b13ae238"
+  },
+  {
+   "ebook_id": "24797",
+   "doc_id": "pg24797",
+   "rel_path": "pg24797.txt",
+   "title": "A History of Sea Power",
+   "author": "Stevens, William Oliver, 1878-1955; Westcott, Allan F. (Allan Ferguson), 1882-1953",
+   "language": "English",
+   "bytes": 818256,
+   "sha256": "f4cbd06b623504699884413b0f4a170cb6de7c36f57ef8a228ab3a3d3767c25f"
+  },
+  {
+   "ebook_id": "21934",
+   "doc_id": "pg21934",
+   "rel_path": "pg21934.txt",
+   "title": "The Gold Of Fairnilee",
+   "author": "Lang, Andrew, 1844-1912",
+   "language": "English",
+   "bytes": 77788,
+   "sha256": "827ea1752ebdb6614b4b3a602a8f01a3eb0a5ff7b1eabc6000e3d9eae9e1e89b"
+  },
+  {
+   "ebook_id": "1667",
+   "doc_id": "pg1667",
+   "rel_path": "pg1667.txt",
+   "title": "My Aunt Margaret's Mirror",
+   "author": "Scott, Walter, 1771-1832",
+   "language": "English",
+   "bytes": 78529,
+   "sha256": "fdb746eb0210f9118a8aa17eab5b10465f66785c3467a36726b36033fdc82a90"
+  },
+  {
+   "ebook_id": "19567",
+   "doc_id": "pg19567",
+   "rel_path": "pg19567.txt",
+   "title": "No Refuge but in Truth",
+   "author": "Smith, Goldwin, 1823-1910",
+   "language": "English",
+   "bytes": 35823,
+   "sha256": "79ae394e6c51adfae6fb1c2be1192c2f652bc436fa366ff6a839fd8c4ced3b59"
+  },
+  {
+   "ebook_id": "22461",
+   "doc_id": "pg22461",
+   "rel_path": "pg22461.txt",
+   "title": "Union and Democracy",
+   "author": "Johnson, Allen, 1870-1931",
+   "language": "English",
+   "bytes": 570163,
+   "sha256": "d7c0dacf4070b546af9ff372e5778745ee875de297e697c5ff4518171504a44a"
+  },
+  {
+   "ebook_id": "1951",
+   "doc_id": "pg1951",
+   "rel_path": "pg1951.txt",
+   "title": "The Coming Race",
+   "author": "Lytton, Edward Bulwer Lytton, Baron, 1803-1873",
+   "language": "English",
+   "bytes": 302385,
+   "sha256": "ec2a9b2bd1238cc43c792335b753815e07585b3677baf4170484a57b585cdf13"
+  },
+  {
+   "ebook_id": "15172",
+   "doc_id": "pg15172",
+   "rel_path": "pg15172.txt",
+   "title": "The Ceremonies of the Holy-Week at Rome",
+   "author": "Baggs, Charles Michael, 1806-1845",
+   "language": "English",
+   "bytes": 265446,
+   "sha256": "7e2308f951dd393ad545b165a98e1e4fe876f81e014771f310441503903c479e"
+  },
+  {
+   "ebook_id": "24667",
+   "doc_id": "pg24667",
+   "rel_path": "pg24667.txt",
+   "title": "Aether and Gravitation",
+   "author": "Hooper, William George",
+   "language": "English",
+   "bytes": 959104,
+   "sha256": "241496899eb266ca9de75154c448af865859f24b4ebb20552ae693da5009040f"
+  },
+  {
+   "ebook_id": "17742",
+   "doc_id": "pg17742",
+   "rel_path": "pg17742.txt",
+   "title": "Navajo weavers\nThird Annual Report of the Bureau of Ethnology to the Secretary of the Smithsonian Institution, 1881-'82, Government Printing Office, Washington, 1884, pages 371-392.",
+   "author": "Matthews, Washington, 1843-1905",
+   "language": "English",
+   "bytes": 37631,
+   "sha256": "bbd760de0d87740f0ed09c50a34942ad39da97ceaada2b0f23f1c40680ccb999"
+  },
+  {
+   "ebook_id": "28424",
+   "doc_id": "pg28424",
+   "rel_path": "pg28424.txt",
+   "title": "Tales From Scottish Ballads",
+   "author": "Grierson, Elizabeth W. (Elizabeth Wilson); Stewart, Allan, 1865-1951 [Illustrator]",
+   "language": "English",
+   "bytes": 394786,
+   "sha256": "3c811eb9c863292c10d0aba1c5de0726f5f3979e102084e87bdc2b98b055c728"
+  },
+  {
+   "ebook_id": "28834",
+   "doc_id": "pg28834",
+   "rel_path": "pg28834.txt",
+   "title": "The Story of Yvashka with the Bear's Ear",
+   "author": "Borrow, George, 1803-1881; Wise, Thomas James, 1859-1937 [Editor]",
+   "language": "English",
+   "bytes": 14078,
+   "sha256": "857748d235b64471ad1f1ecb93e9c944c316eb8398a07a95a42486cfe466f3b9"
+  },
+  {
+   "ebook_id": "22305",
+   "doc_id": "pg22305",
+   "rel_path": "pg22305.txt",
+   "title": "The Naval History of the United States. Volume 1",
+   "author": "Abbot, Willis J. (Willis John), 1863-1934",
+   "language": "English",
+   "bytes": 979955,
+   "sha256": "e80e5c612cf1a274d1ce0ea013a680a2c28d5621ec3fdc952a151059e2130b67"
+  },
+  {
+   "ebook_id": "150",
+   "doc_id": "pg150",
+   "rel_path": "pg150.txt",
+   "title": "The Republic",
+   "author": "Plato, 428? BCE-348? BCE; Jowett, Benjamin, 1817-1893 [Translator]",
+   "language": "English",
+   "bytes": 679225,
+   "sha256": "e4d0f1ddbb66adb8412e2fc935631a9df7a4a3d982a87d937ecd993d4b15ec1f"
+  },
+  {
+   "ebook_id": "30086",
+   "doc_id": "pg30086",
+   "rel_path": "pg30086.txt",
+   "title": "Has Anyone Here Seen Kelly?",
+   "author": "Walton, Bryce, 1918-1988; Orban, Paul, 1896-1974 [Illustrator]",
+   "language": "English",
+   "bytes": 21020,
+   "sha256": "3377c234cb633395824a338c2d10ee640b448de12af97b3a2d8ea717eff47fab"
+  },
+  {
+   "ebook_id": "19296",
+   "doc_id": "pg19296",
+   "rel_path": "pg19296.txt",
+   "title": "Tablets of the Divine Plan",
+   "author": "\u02bbAbdu'l-Bah\u00e1, 1844-1921",
+   "language": "English",
+   "bytes": 97592,
+   "sha256": "eace3ee2c8efd21c4b2364747763ec2b21e9ed329b104cadc32a904befbe925a"
+  },
+  {
+   "ebook_id": "17803",
+   "doc_id": "pg17803",
+   "rel_path": "pg17803.txt",
+   "title": "Laxd\u00e6la Saga\nTranslated from the Icelandic",
+   "author": "Press, Muriel A. C. [Translator]",
+   "language": "English",
+   "bytes": 395993,
+   "sha256": "9fdb40f8ce8df224f85b2536e28e8dd56462c02621eb12a8cc55f92eaccf680d"
+  },
+  {
+   "ebook_id": "13729",
+   "doc_id": "pg13729",
+   "rel_path": "pg13729.txt",
+   "title": "Notes and Queries, Number 37, July 13, 1850",
+   "author": "Various",
+   "language": "English",
+   "bytes": 87669,
+   "sha256": "c99c318662d8299d340395e8b71ea2c12cc5059b01c915eb3b32e0be9b439d40"
+  },
+  {
+   "ebook_id": "26027",
+   "doc_id": "pg26027",
+   "rel_path": "pg26027.txt",
+   "title": "Puck of Pook's Hill",
+   "author": "Kipling, Rudyard, 1865-1936; Rackham, Arthur, 1867-1939 [Illustrator]",
+   "language": "English",
+   "bytes": 333826,
+   "sha256": "96a8b99d450d1ca2bec1b330f010bf3e74846593a879cc494744b85b67db2c33"
+  },
+  {
+   "ebook_id": "10459",
+   "doc_id": "pg10459",
+   "rel_path": "pg10459.txt",
+   "title": "The Celtic Twilight",
+   "author": "Yeats, W. B. (William Butler), 1865-1939",
+   "language": "English",
+   "bytes": 208702,
+   "sha256": "57d4045de9be0d7e1c9ddd0b8a3ce6e5756d1ce405b0e215f64717431ddf33f3"
+  },
+  {
+   "ebook_id": "18546",
+   "doc_id": "pg18546",
+   "rel_path": "pg18546.txt",
+   "title": "Denslow's Mother Goose",
+   "author": "Denslow, W. W. (William Wallace), 1856-1915 [Illustrator]",
+   "language": "English",
+   "bytes": 9866,
+   "sha256": "16096f3bcab2dd4d7408f0ba6e301cca238b871438018bfa59ccfc6681d5fc48"
+  },
+  {
+   "ebook_id": "15800",
+   "doc_id": "pg15800",
+   "rel_path": "pg15800.txt",
+   "title": "How to Teach Religion\nPrinciples and Methods",
+   "author": "Betts, George Herbert, 1868-1934",
+   "language": "English",
+   "bytes": 362567,
+   "sha256": "51095ec11478f273ecf091f8a3eebf2d4ddb449654dcf4634c615b7903804319"
+  },
+  {
+   "ebook_id": "16028",
+   "doc_id": "pg16028",
+   "rel_path": "pg16028.txt",
+   "title": "The Atlantic Monthly, Volume 12, No. 73, November, 1863\nA Magazine of Literature, Art, and Politics",
+   "author": "Various",
+   "language": "English",
+   "bytes": 489727,
+   "sha256": "d4e2cdfd0e439a5d720a2aa47ec60c0675d0c72bd5cdd00f3de06f16ccc1c46e"
+  },
+  {
+   "ebook_id": "18102",
+   "doc_id": "pg18102",
+   "rel_path": "pg18102.txt",
+   "title": "The Philippine Islands, 1493-1898 \u2014 Volume 24 of 55\n1630-34\nExplorations by Early Navigators, Descriptions of the Islands and Their Peoples, Their History and Records of the Catholic Missions, As Related in Contemporaneous Books and Manuscripts, Showing the Political, Economic, Commercial and Religious Conditions of Those Islands from Their Earliest Relations with European Nations to the Close of the Nineteenth Century",
+   "author": "Blair, Emma Helen, 1851-1911 [Editor]; Bourne, Edward Gaylord, 1860-1908 [Commentator]; Robertson, James Alexander, 1873-1939 [Editor]",
+   "language": "English",
+   "bytes": 530060,
+   "sha256": "25ccc83876cb80e207fb4763280fec378d5dd14c8318f723014a7f05fefca411"
+  },
+  {
+   "ebook_id": "10803",
+   "doc_id": "pg10803",
+   "rel_path": "pg10803.txt",
+   "title": "A General History and Collection of Voyages and Travels \u2014 Volume 02\nArranged in Systematic Order: Forming a Complete History of the Origin and Progress of Navigation, Discovery, and Commerce, by Sea and Land, from the Earliest Ages to the Present Time",
+   "author": "Kerr, Robert, 1755-1813",
+   "language": "English",
+   "bytes": 1271486,
+   "sha256": "2037409d5c01b97490f5aa2a3b12034661e365635544c8511ec0367ca2e6513d"
+  },
+  {
+   "ebook_id": "16671",
+   "doc_id": "pg16671",
+   "rel_path": "pg16671.txt",
+   "title": "Scientific American Supplement, No. 643,  April 28, 1888",
+   "author": "Various",
+   "language": "English",
+   "bytes": 213838,
+   "sha256": "8d572694e306a908f4bfa4e33494f9ea8bb3bb11dc7e1c4483a2394d97db0b68"
+  },
+  {
+   "ebook_id": "14583",
+   "doc_id": "pg14583",
+   "rel_path": "pg14583.txt",
+   "title": "The Continental Monthly, Vol. 1, No. 3, March, 1862",
+   "author": "Various",
+   "language": "English",
+   "bytes": 507722,
+   "sha256": "4aec6a56d717fa497b874fe25e7797eaa3fc10be439d397c561bcb6fb7a79b2d"
+  },
+  {
+   "ebook_id": "26181",
+   "doc_id": "pg26181",
+   "rel_path": "pg26181.txt",
+   "title": "Stories of Siegfried, Told to the Children",
+   "author": "Macgregor, Mary; Chisholm, Louey, 1863-1948 [Editor]; Fell, Herbert Granville, 1872-1951 [Illustrator]",
+   "language": "English",
+   "bytes": 111733,
+   "sha256": "5b109a14a563f998721f8a4ab70bde9a349ce5bcb4d4a6f2e17e312b75026930"
+  },
+  {
+   "ebook_id": "11851",
+   "doc_id": "pg11851",
+   "rel_path": "pg11851.txt",
+   "title": "U.S. Copyright Renewals, 1975 January - June",
+   "author": "Library of Congress. Copyright Office",
+   "language": "English",
+   "bytes": 673816,
+   "sha256": "029120d0a43bbb4cd6fc8b4412eb41dc96312700efc20ee74b241b5867287303"
+  },
+  {
+   "ebook_id": "28643",
+   "doc_id": "pg28643",
+   "rel_path": "pg28643.txt",
+   "title": "Belly Laugh",
+   "author": "Garrett, Randall, 1927-1987; Berger, Charles J. [Illustrator]",
+   "language": "English",
+   "bytes": 5935,
+   "sha256": "16c38574ef48f8446fdb0cb19b0a8e3cb8a53dc0e8983afb1dfd353aa855a3b2"
+  },
+  {
+   "ebook_id": "19244",
+   "doc_id": "pg19244",
+   "rel_path": "pg19244.txt",
+   "title": "The Light of Divine Guidance (Volume 1)",
+   "author": "Shoghi, Effendi, 1897-1957",
+   "language": "English",
+   "bytes": 478969,
+   "sha256": "6c276a5fae8259504e508c390d9d67430c653d778ead945e65d5e4e0d7862707"
+  },
+  {
+   "ebook_id": "24790",
+   "doc_id": "pg24790",
+   "rel_path": "pg24790.txt",
+   "title": "Early English Meals and Manners",
+   "author": "Furnivall, Frederick James, 1825-1910 [Editor]",
+   "language": "English",
+   "bytes": 1347521,
+   "sha256": "4e2be1267da71877506e632e84ba86b02e06d22315acc0dbda5a64dd1a2356dc"
+  },
+  {
+   "ebook_id": "20861",
+   "doc_id": "pg20861",
+   "rel_path": "pg20861.txt",
+   "title": "Friendship",
+   "author": "Black, Hugh, 1868-1953",
+   "language": "English",
+   "bytes": 200682,
+   "sha256": "f37b54fef28fb6fae84ecfaedcb12910d64fc62275086b6f7d7508a65e815e57"
+  },
+  {
+   "ebook_id": "26357",
+   "doc_id": "pg26357",
+   "rel_path": "pg26357.txt",
+   "title": "Is the Young Man Absalom Safe?\nA Sermon Preached in the Church of St. Mary Magdalene, Stoke Bishop, on Sunday, July 19th, 1885",
+   "author": "Wright, David",
+   "language": "English",
+   "bytes": 16616,
+   "sha256": "eb21dceb5912281b03e0859e8dc346bd1e38743bf6c059a86598e80754f1ca13"
+  },
+  {
+   "ebook_id": "13620",
+   "doc_id": "pg13620",
+   "rel_path": "pg13620.txt",
+   "title": "The World's Greatest Books \u2014 Volume 13 \u2014 Religion and Philosophy",
+   "author": "Mee, Arthur, 1875-1943 [Editor]; Hammerton, J. A. (John Alexander), 1871-1949 [Editor]",
+   "language": "English",
+   "bytes": 657064,
+   "sha256": "e48b9dab6ed4d042831bd98bf1830aaa8f26c0bc4d2a10aff924e50ea607a69f"
+  },
+  {
+   "ebook_id": "16538",
+   "doc_id": "pg16538",
+   "rel_path": "pg16538.txt",
+   "title": "The Alleged Haunting of B\u2014\u2014 House\nIncluding a Journal Kept During the Tenancy of Colonel Lemesurier Taylor",
+   "author": "Goodrich-Freer, A. (Ada), 1865-1931 [Editor]; Bute, John Patrick Crichton-Stuart, Marquess of, 1847-1900 [Editor]",
+   "language": "English",
+   "bytes": 321870,
+   "sha256": "c99cf91051222432b1b18e6cacba7290bcaa034cf790daf5b222f305fa07e000"
+  },
+  {
+   "ebook_id": "17350",
+   "doc_id": "pg17350",
+   "rel_path": "pg17350.txt",
+   "title": "The Practice and Theory of Bolshevism",
+   "author": "Russell, Bertrand, 1872-1970",
+   "language": "English",
+   "bytes": 229598,
+   "sha256": "31ac8f82f06f15a880f15e188ac4454ea61eb0e82e02016960c380ca5e8ae4d7"
+  },
+  {
+   "ebook_id": "24541",
+   "doc_id": "pg24541",
+   "rel_path": "pg24541.txt",
+   "title": "Between the Lines: Secret Service Stories Told Fifty Years After",
+   "author": "Smith, Henry Bascom, -1916",
+   "language": "English",
+   "bytes": 391091,
+   "sha256": "8db4b201c99b37b6ffcce85fb09edfff46291008211efd46a15036d53f2cb2b9"
+  },
+  {
+   "ebook_id": "25440",
+   "doc_id": "pg25440",
+   "rel_path": "pg25440.txt",
+   "title": "An Undivided Union",
+   "author": "Optic, Oliver, 1822-1897; Stratemeyer, Edward, 1862-1930",
+   "language": "English",
+   "bytes": 503172,
+   "sha256": "7fc8fdbc97fb17f46b6fac0339fe98ecff444fa3da17901853f71d59ae275f20"
+  },
+  {
+   "ebook_id": "13014",
+   "doc_id": "pg13014",
+   "rel_path": "pg13014.txt",
+   "title": "The Talking Deaf Man\nA Method Proposed, Whereby He Who is Born Deaf, May Learn to Speak",
+   "author": "Amman, Johann Conrad, 1669-1724; Foot, Daniel, active 1693 [Translator]",
+   "language": "English",
+   "bytes": 56120,
+   "sha256": "ad45aa552a21c9a903e7b233c361c196e6757a32782a7a0e78e99123fba4c8cd"
+  },
+  {
+   "ebook_id": "23",
+   "doc_id": "pg23",
+   "rel_path": "pg23.txt",
+   "title": "Narrative of the Life of Frederick Douglass, an American Slave",
+   "author": "Douglass, Frederick, 1818-1895",
+   "language": "English",
+   "bytes": 225365,
+   "sha256": "4ef9c36d2c4db87c8e8b331e679f7c1f3be7e6642cb3ec8933104857cc81a0c4"
+  },
+  {
+   "ebook_id": "20205",
+   "doc_id": "pg20205",
+   "rel_path": "pg20205.txt",
+   "title": "The Maya Chronicles\nBrinton's Library Of Aboriginal American Literature,  Number 1",
+   "author": "Brinton, Daniel G. (Daniel Garrison), 1837-1899 [Editor]",
+   "language": "English",
+   "bytes": 333308,
+   "sha256": "89aba271af3b895f54d21c73b46fd8e951678357e7025cf44946aa9e68b121ae"
+  },
+  {
+   "ebook_id": "17",
+   "doc_id": "pg17",
+   "rel_path": "pg17.txt",
+   "title": "The Book of Mormon",
+   "author": "Smith, Joseph, Jr., 1805-1844; Church of Jesus Christ of Latter-day Saints",
+   "language": "English",
+   "bytes": 1467812,
+   "sha256": "13452ffd1554a6b03d6451631e0b059257a41c6153b2f41c278a6f7178de0007"
+  },
+  {
+   "ebook_id": "24913",
+   "doc_id": "pg24913",
+   "rel_path": "pg24913.txt",
+   "title": "The Monster",
+   "author": "Tenneshaw, S. M.",
+   "language": "English",
+   "bytes": 79669,
+   "sha256": "2cb690b468ec575a4f4d4bec210ae0e5bee7aed887030bae1f29bb6dd62af725"
+  },
+  {
+   "ebook_id": "11283",
+   "doc_id": "pg11283",
+   "rel_path": "pg11283.txt",
+   "title": "Plays of Gods and Men",
+   "author": "Dunsany, Lord, 1878-1957",
+   "language": "English",
+   "bytes": 116588,
+   "sha256": "900e1e109da6f858e95a775457c9ca7f9f2e6d9df1d6e2ef4588bd8710cdd2c7"
+  },
+  {
+   "ebook_id": "26191",
+   "doc_id": "pg26191",
+   "rel_path": "pg26191.txt",
+   "title": "Citadel",
+   "author": "Budrys, Algis, 1931-2008; Van Dongen, H. R., 1920-2010 [Illustrator]",
+   "language": "English",
+   "bytes": 52426,
+   "sha256": "1da248d1e940f9871ae5f252caa1c53810aad0daacb0ea8fd0e8027cb85fc187"
+  },
+  {
+   "ebook_id": "29608",
+   "doc_id": "pg29608",
+   "rel_path": "pg29608.txt",
+   "title": "Personal Recollections of a Cavalryman\nWith Custer's Michigan Cavalry Brigade in the Civil War",
+   "author": "Kidd, James Harvey, 1840-1913",
+   "language": "English",
+   "bytes": 710184,
+   "sha256": "37cb77c3ace31f22400a808567eada9f8bd9aed91efd162f2483de5afcd387d1"
+  },
+  {
+   "ebook_id": "15298",
+   "doc_id": "pg15298",
+   "rel_path": "pg15298.txt",
+   "title": "Sword and crozier, drama in five acts",
+   "author": "Indri\u00f0i Einarsson, 1851-1939; Hollander, Lee M. (Lee Milton), 1880-1972 [Translator]",
+   "language": "English",
+   "bytes": 191996,
+   "sha256": "d929d03e669d8f155e1ba803df4d80116ac7e0ad9fbe5b30b0b1a5b95200e7e6"
+  },
+  {
+   "ebook_id": "14446",
+   "doc_id": "pg14446",
+   "rel_path": "pg14446.txt",
+   "title": "A Supplement to A Compilation of the Messages and Papers of the Presidents: William McKinley",
+   "author": "McKinley, William, 1843-1901; Richardson, James D. (James Daniel), 1843-1914 [Editor]",
+   "language": "English",
+   "bytes": 828478,
+   "sha256": "b30942f8d629cdccf46bfb0089c85504600af2c2651210134eadee28c9658417"
+  },
+  {
+   "ebook_id": "15240",
+   "doc_id": "pg15240",
+   "rel_path": "pg15240.txt",
+   "title": "A Journal of a Tour in the Congo Free State",
+   "author": "Dorman, Marcus R. P., 1868-1907",
+   "language": "English",
+   "bytes": 303718,
+   "sha256": "06ccecfb4eed10bec9544bec2ca64cdd48430f197e96ce866374ca6a52ca61b7"
+  },
+  {
+   "ebook_id": "26477",
+   "doc_id": "pg26477",
+   "rel_path": "pg26477.txt",
+   "title": "Observations on the Florid Song; Or, Sentiments on the Ancient and Modern Singers",
+   "author": "Tosi, Pier Francesco, 1653?-1732; Galliard, John Ernest, -1747 [Translator]",
+   "language": "English",
+   "bytes": 180442,
+   "sha256": "5f033e9b2d35d7388659067fab95e6e1ed8dc8c06be12923f49b01be88750c97"
+  },
+  {
+   "ebook_id": "19118",
+   "doc_id": "pg19118",
+   "rel_path": "pg19118.txt",
+   "title": "The Philippine Islands, 1493-1898 \u2014 Volume 25 of 55\n1635-36\nExplorations by Early Navigators, Descriptions of the Islands and Their Peoples, Their History and Records of the Catholic Missions, As Related in Contemporaneous Books and Manuscripts, Showing the Political, Economic, Commercial and Religious Conditions of Those Islands from Their Earliest Relations with European Nations to the Close of the Nineteenth Century",
+   "author": "Blair, Emma Helen, 1851-1911 [Editor]; Bourne, Edward Gaylord, 1860-1908 [Commentator]; Robertson, James Alexander, 1873-1939 [Editor]",
+   "language": "English",
+   "bytes": 492876,
+   "sha256": "222dcef552410a80de534912a814877438b3e29d195f325f3a65dab848a10283"
+  },
+  {
+   "ebook_id": "29160",
+   "doc_id": "pg29160",
+   "rel_path": "pg29160.txt",
+   "title": "Operation Lorelie",
+   "author": "Salton, William P.; Ashman, William [Illustrator]",
+   "language": "English",
+   "bytes": 8651,
+   "sha256": "0068cc00ef3be0406a87b2073c04744a10cf3568deac6ca853b5528488534f9d"
+  },
+  {
+   "ebook_id": "19750",
+   "doc_id": "pg19750",
+   "rel_path": "pg19750.txt",
+   "title": "The Waif Woman",
+   "author": "Stevenson, Robert Louis, 1850-1894",
+   "language": "English",
+   "bytes": 36351,
+   "sha256": "11196d7bf5e5e0b0d23a6dda212b06943a88a74eb69d75ef34b5b06b26ae815f"
+  },
+  {
+   "ebook_id": "28187",
+   "doc_id": "pg28187",
+   "rel_path": "pg28187.txt",
+   "title": "The Wanderings and Homes of Manuscripts",
+   "author": "James, M. R. (Montague Rhodes), 1862-1936",
+   "language": "English",
+   "bytes": 134427,
+   "sha256": "ae0e9c5b5780934f813e524973b0c1363fbf3923e868db41fb39eb014b82bb0d"
+  },
+  {
+   "ebook_id": "28951",
+   "doc_id": "pg28951",
+   "rel_path": "pg28951.txt",
+   "title": "Frontier service during the rebellion",
+   "author": "Pettis, George H., 1834-1909",
+   "language": "English",
+   "bytes": 56467,
+   "sha256": "077148461906b13bd2843c97f8010b510c68bc102a47bbff0388d16f2cc98aa1"
+  },
+  {
+   "ebook_id": "24204",
+   "doc_id": "pg24204",
+   "rel_path": "pg24204.txt",
+   "title": "The Lost Despatch",
+   "author": "Lincoln, Natalie Sumner, 1881-1935",
+   "language": "English",
+   "bytes": 324249,
+   "sha256": "dce87a5da5fc93cae161795ec82071abe8f770d61349e6c9e7f63cad9cb3ef21"
+  },
+  {
+   "ebook_id": "25628",
+   "doc_id": "pg25628",
+   "rel_path": "pg25628.txt",
+   "title": "The Nothing Equation",
+   "author": "Godwin, Tom, 1915-1980",
+   "language": "English",
+   "bytes": 17399,
+   "sha256": "b1084327b213252428332d7a83864b9a72ad7d362d97fadc40c82259e4f83748"
+  },
+  {
+   "ebook_id": "1213",
+   "doc_id": "pg1213",
+   "rel_path": "pg1213.txt",
+   "title": "The Man That Corrupted Hadleyburg",
+   "author": "Twain, Mark, 1835-1910",
+   "language": "English",
+   "bytes": 102116,
+   "sha256": "d8a7feeb2cf71d684731a4b9fdf75dfda7a45009054e4542b131ac95258ebe2d"
+  },
+  {
+   "ebook_id": "19461",
+   "doc_id": "pg19461",
+   "rel_path": "pg19461.txt",
+   "title": "Tales of Wonder Every Child Should Know",
+   "author": "Wiggin, Kate Douglas Smith, 1856-1923 [Editor]; Smith, Nora Archibald, 1859-1934 [Editor]",
+   "language": "English",
+   "bytes": 698833,
+   "sha256": "b3216bf28184f053699788a865228432f2e1e2c0ae47e73a3f22123f539ae5f0"
+  },
+  {
+   "ebook_id": "13033",
+   "doc_id": "pg13033",
+   "rel_path": "pg13033.txt",
+   "title": "Three Expeditions into the Interior of Eastern Australia, Volume 2\nWith Descriptions of the Recently Explored Region of Australia Felix, and of the Present Colony of New South Wales",
+   "author": "Mitchell, T. L. (Thomas Livingstone), 1792-1855",
+   "language": "English",
+   "bytes": 813228,
+   "sha256": "9ddefc6fd66d27e704c63a5146d5a227051db28e49816f0ce70e42918659829a"
+  },
+  {
+   "ebook_id": "17910",
+   "doc_id": "pg17910",
+   "rel_path": "pg17910.txt",
+   "title": "The Mafulu: Mountain People of British New Guinea",
+   "author": "Williamson, Robert Wood, 1856-1932",
+   "language": "English",
+   "bytes": 581987,
+   "sha256": "733fab4590c701c13ce040e8ba7f187548793311ab398c3c9855df961eaf8fc7"
+  },
+  {
+   "ebook_id": "15379",
+   "doc_id": "pg15379",
+   "rel_path": "pg15379.txt",
+   "title": "Robert Moffat, the missionary hero of Kuruman",
+   "author": "Deane, David J.",
+   "language": "English",
+   "bytes": 230912,
+   "sha256": "db9ff465f036606c1e6fa48097a5d8f03e7a5198f9cf323a128e39913ecbf283"
+  },
+  {
+   "ebook_id": "28824",
+   "doc_id": "pg28824",
+   "rel_path": "pg28824.txt",
+   "title": "The mermaid's prophecy, and other songs relating to Queen Dagmar",
+   "author": "Borrow, George, 1803-1881; Wise, Thomas James, 1859-1937 [Editor]",
+   "language": "English",
+   "bytes": 17038,
+   "sha256": "52df5a8fecd7b4a64640d2d7798bdca8d9cf02d4f7e524f9bf52e2e8ca5b723e"
+  },
+  {
+   "ebook_id": "10951",
+   "doc_id": "pg10951",
+   "rel_path": "pg10951.txt",
+   "title": "A Compilation of the Messages and Papers of the Presidents. Volume 5, part 1: Presidents Taylor and Fillmore",
+   "author": "Richardson, James D. (James Daniel), 1843-1914 [Editor]",
+   "language": "English",
+   "bytes": 516515,
+   "sha256": "c6af4933f4ad88462eb8a92477d1183c5ab90ea9cb4eb5f35912d7e058fb623c"
+  },
+  {
+   "ebook_id": "16516",
+   "doc_id": "pg16516",
+   "rel_path": "pg16516.txt",
+   "title": "Walker's Appeal, with a Brief Sketch of His Life\nAnd Also Garnet's Address to the Slaves of the United States of America",
+   "author": "Walker, David, 1785?-1830; Garnet, Henry Highland, 1815-1882",
+   "language": "English",
+   "bytes": 183325,
+   "sha256": "e5451043333d460836849cc7be9930c2021307749f46a83569d5c96a20e635d6"
+  },
+  {
+   "ebook_id": "14239",
+   "doc_id": "pg14239",
+   "rel_path": "pg14239.txt",
+   "title": "Golden Steps to Respectability, Usefulness and Happiness\nBeing a Series of Lectures to Youth of Both Sexes, on Character, Principles, Associates, Amusements, Religion, and Marriage",
+   "author": "Austin, John Mather, 1805-1880",
+   "language": "English",
+   "bytes": 238692,
+   "sha256": "72efe71264efcd16a77f8eb44c6e79f67b75408fecf494323297e7e91d7a0773"
+  },
+  {
+   "ebook_id": "14120",
+   "doc_id": "pg14120",
+   "rel_path": "pg14120.txt",
+   "title": "Answer to Dr. Priestley's Letters to a Philosophical Unbeliever",
+   "author": "Hammon, William; Turner, Matthew, -1788?",
+   "language": "English",
+   "bytes": 103119,
+   "sha256": "0dcdc94775a8e5522f519911c9fdab01ca11cda9fa7e9a490f4ebd04e7b60f2b"
+  },
+  {
+   "ebook_id": "27631",
+   "doc_id": "pg27631",
+   "rel_path": "pg27631.txt",
+   "title": "Dead World",
+   "author": "Douglas, Jack; Barr, George, 1937- [Illustrator]",
+   "language": "English",
+   "bytes": 30818,
+   "sha256": "fd25c025ba4d013936b593571b4b2cb7dee4719e9dcf356880976405fd1746aa"
+  },
+  {
+   "ebook_id": "20668",
+   "doc_id": "pg20668",
+   "rel_path": "pg20668.txt",
+   "title": "The Tribes and Castes of the Central Provinces of India, Volume 4",
+   "author": "Russell, R. V. (Robert Vane), 1873-1915",
+   "language": "English",
+   "bytes": 1357193,
+   "sha256": "b2263c150fb81ac9ade186db9c2134ded119db5d644432a588185dd0d019f2a0"
+  },
+  {
+   "ebook_id": "26542",
+   "doc_id": "pg26542",
+   "rel_path": "pg26542.txt",
+   "title": "On The Affinities of Leptarctus primus of Leidy\nAmerican Museum of Natural History, Vol. VI, Article VIII, pp. 229-331.",
+   "author": "Wortman, Jacob Lawson",
+   "language": "English",
+   "bytes": 5535,
+   "sha256": "6371747f346bf0b3c99797f70bbb88496ae0e883011f591255a264431149f56b"
+  },
+  {
+   "ebook_id": "18607",
+   "doc_id": "pg18607",
+   "rel_path": "pg18607.txt",
+   "title": "The Man\u00f3bos of Mindan\u00e1o\nMemoirs of the National Academy of Sciences, Volume XXIII, First Memoir",
+   "author": "Garvan, John M.",
+   "language": "English",
+   "bytes": 1017937,
+   "sha256": "a9b3f6d12f4eb57746f23298d49906572a6b1537a4aa1a48e3590945704a0ff4"
+  },
+  {
+   "ebook_id": "18584",
+   "doc_id": "pg18584",
+   "rel_path": "pg18584.txt",
+   "title": "The Edge of the Knife",
+   "author": "Piper, H. Beam, 1904-1964",
+   "language": "English",
+   "bytes": 94222,
+   "sha256": "f1eb5181becbd14548a4a5cc99fa204b27d3e22ea4e76cc946c8e378967565e8"
+  },
+  {
+   "ebook_id": "11580",
+   "doc_id": "pg11580",
+   "rel_path": "pg11580.txt",
+   "title": "The Teaching of Jesus",
+   "author": "Jackson, George, 1864-1945",
+   "language": "English",
+   "bytes": 302219,
+   "sha256": "3ef21bdd3aa9cdec58f32d40354c1d495f773e126e25686dcb2d1b4a0437d93e"
+  },
+  {
+   "ebook_id": "21821",
+   "doc_id": "pg21821",
+   "rel_path": "pg21821.txt",
+   "title": "The Mark of Cain",
+   "author": "Lang, Andrew, 1844-1912",
+   "language": "English",
+   "bytes": 333773,
+   "sha256": "b6478074b1af1898f5c1ef77a961c87a880780590ee56adc62fa49d41d03261c"
+  },
+  {
+   "ebook_id": "23155",
+   "doc_id": "pg23155",
+   "rel_path": "pg23155.txt",
+   "title": "Western Characters; or, Types of Border Life in the Western States",
+   "author": "McConnel, John Ludlum, 1826-1862; Darley, Felix Octavius Carr, 1822-1888 [Illustrator]",
+   "language": "English",
+   "bytes": 477092,
+   "sha256": "b6292093d9add0d031a9f2534dd530b35f350941fd5219d03bcbbc1119d7b8ab"
+  },
+  {
+   "ebook_id": "21325",
+   "doc_id": "pg21325",
+   "rel_path": "pg21325.txt",
+   "title": "Outlines of Greek and Roman Medicine",
+   "author": "Elliott, James, Sir, 1880-1959",
+   "language": "English",
+   "bytes": 228522,
+   "sha256": "dcc91b72c4703b840c0b63873d4ad369629fe4d3cf758dcb11e7f42e6facb833"
+  },
+  {
+   "ebook_id": "25732",
+   "doc_id": "pg25732",
+   "rel_path": "pg25732.txt",
+   "title": "The Faust-Legend and Goethe's 'Faust'",
+   "author": "Cotterill, H. B. (Henry Bernard), 1846-1924",
+   "language": "English",
+   "bytes": 169618,
+   "sha256": "aa0cd7f38583191fc64caac6eb10600193388dc2449d82467fefe245aa38cdf1"
+  },
+  {
+   "ebook_id": "18359",
+   "doc_id": "pg18359",
+   "rel_path": "pg18359.txt",
+   "title": "The Story of My Boyhood and Youth",
+   "author": "Muir, John, 1838-1914",
+   "language": "English",
+   "bytes": 303061,
+   "sha256": "3305f52214da3e2e94bd1be253bbba99ff785ef9d2d8d2d12fb0807efdf0bcef"
+  },
+  {
+   "ebook_id": "24423",
+   "doc_id": "pg24423",
+   "rel_path": "pg24423.txt",
+   "title": "Fifty years with the Revere Copper Co.\nA Paper Read at the Stockholders' Meeting held on Monday 24 March 1890",
+   "author": "Snow, S. T. (Samuel Thomas), 1824-1901",
+   "language": "English",
+   "bytes": 35892,
+   "sha256": "4fb3c68cc09bd5c95ef194a485810a65baa2196501778ee881a0b2c180440e5c"
+  },
+  {
+   "ebook_id": "23302",
+   "doc_id": "pg23302",
+   "rel_path": "pg23302.txt",
+   "title": "A flower book",
+   "author": "Coybee, Eden; Benson, Nellie [Illustrator]",
+   "language": "English",
+   "bytes": 12195,
+   "sha256": "587abe97d15d813835df1b8bf1f40bc731a0a0a7f15c9e73a044afaa68d837f5"
+  },
+  {
+   "ebook_id": "2616",
+   "doc_id": "pg2616",
+   "rel_path": "pg2616.txt",
+   "title": "Memoirs of General William T. Sherman \u2014 Volume 1",
+   "author": "Sherman, William T. (William Tecumseh), 1820-1891",
+   "language": "English",
+   "bytes": 1033854,
+   "sha256": "16c7e8bfc2c19e34767aeae8b794feb47ff256ef43a3b14f440c9634e50a8651"
+  },
+  {
+   "ebook_id": "26038",
+   "doc_id": "pg26038",
+   "rel_path": "pg26038.txt",
+   "title": "Drawings and Pharmacy in Al-Zahrawi's 10th-Century Surgical Treatise",
+   "author": "Hamarneh, Sami Khalaf, 1925-",
+   "language": "English",
+   "bytes": 36608,
+   "sha256": "354fa3c1f2d435f3446597fc085836cd5c1d5611922a2593bc9e0c9748fe730d"
+  },
+  {
+   "ebook_id": "24379",
+   "doc_id": "pg24379",
+   "rel_path": "pg24379.txt",
+   "title": "The Admiral's Caravan",
+   "author": "Carryl, Charles E. (Charles Edward), 1841-1920; Birch, Reginald B. (Reginald Bathurst), 1856-1943 [Illustrator]",
+   "language": "English",
+   "bytes": 125168,
+   "sha256": "4718a4688de1a6b8d1caeaf355b0a5054144428862348b29b1cb52a9293d6573"
+  },
+  {
+   "ebook_id": "2627",
+   "doc_id": "pg2627",
+   "rel_path": "pg2627.txt",
+   "title": "On the Method of Zadig\nEssay #1 from \"Science and Hebrew Tradition\"",
+   "author": "Huxley, Thomas Henry, 1825-1895",
+   "language": "English",
+   "bytes": 33652,
+   "sha256": "792ed8945d7e293e23e176105b17e4c403962f144fc883deb8aa30737083273e"
+  },
+  {
+   "ebook_id": "23872",
+   "doc_id": "pg23872",
+   "rel_path": "pg23872.txt",
+   "title": "The Professional Approach",
+   "author": "Harness, Charles L., 1915-2005; Thomas, Theodore L., 1920-2005; Schoenherr, John, 1935-2010 [Illustrator]",
+   "language": "English",
+   "bytes": 44118,
+   "sha256": "b16161e4c916b12f9d59ad75da49af9226bef54e15668878862aa706917c39f6"
+  },
+  {
+   "ebook_id": "24302",
+   "doc_id": "pg24302",
+   "rel_path": "pg24302.txt",
+   "title": "The Highest Treason",
+   "author": "Garrett, Randall, 1927-1987",
+   "language": "English",
+   "bytes": 129602,
+   "sha256": "c961b18086597878b11861bb41e1511a80bad04957776755aca44fc4cffce047"
+  },
+  {
+   "ebook_id": "30244",
+   "doc_id": "pg30244",
+   "rel_path": "pg30244.txt",
+   "title": "The Land of the Miamis\nAn Account of the Struggle to Secure Possession of the North-West from the End of the Revolution until 1812",
+   "author": "Barce, Elmore, 1872-1945",
+   "language": "English",
+   "bytes": 670188,
+   "sha256": "c95fad92b32cc2285b2c45b9d9863650728167373b04ab6e789ec6e1a8ce7c5e"
+  },
+  {
+   "ebook_id": "16532",
+   "doc_id": "pg16532",
+   "rel_path": "pg16532.txt",
+   "title": "The Plastic Age",
+   "author": "Marks, Percy, 1891-1956",
+   "language": "English",
+   "bytes": 408983,
+   "sha256": "23d948a0fb3a6ec04292838d3216204a342010b7e05ee894494b9f783fddb91e"
+  },
+  {
+   "ebook_id": "29118",
+   "doc_id": "pg29118",
+   "rel_path": "pg29118.txt",
+   "title": "The Terror from the Depths",
+   "author": "Wright, Sewell Peaslee, 1897-1970",
+   "language": "English",
+   "bytes": 44462,
+   "sha256": "20271b07ae68be93288aff16d662420b7a1cce4793b9161f8329cd3c93c71ddb"
+  },
+  {
+   "ebook_id": "28614",
+   "doc_id": "pg28614",
+   "rel_path": "pg28614.txt",
+   "title": "Ave Roma Immortalis, Vol. 1\nStudies from the Chronicles of Rome",
+   "author": "Crawford, F. Marion (Francis Marion), 1854-1909",
+   "language": "English",
+   "bytes": 468142,
+   "sha256": "1f968b77192cc0651ea5521dd04dda95b4f75321e28a4a145f1441fdbdeabd39"
+  },
+  {
+   "ebook_id": "1148",
+   "doc_id": "pg1148",
+   "rel_path": "pg1148.txt",
+   "title": "The Itinerary of Archbishop Baldwin Through Wales",
+   "author": "Giraldus, Cambrensis, 1146?-1223?",
+   "language": "English",
+   "bytes": 320972,
+   "sha256": "3e16efc5cfb979ece8edac80e068f539aeb91291074809f5812260ddd582c896"
+  },
+  {
+   "ebook_id": "24972",
+   "doc_id": "pg24972",
+   "rel_path": "pg24972.txt",
+   "title": "Reminiscences of Forts Sumter and Moultrie in 1860-'61",
+   "author": "Doubleday, Abner, 1819-1893",
+   "language": "English",
+   "bytes": 238046,
+   "sha256": "16de03ab7f85ee199362e10ed2c3d8795cdcabb4c33c88865b93504d6d8ce0ca"
+  },
+  {
+   "ebook_id": "25958",
+   "doc_id": "pg25958",
+   "rel_path": "pg25958.txt",
+   "title": "The American Missionary \u2014 Volume 52, No. 02, June, 1898",
+   "author": "Various",
+   "language": "English",
+   "bytes": 185426,
+   "sha256": "59b019988348882806ff567155f652b1aebf22e57c1524f758576ab2cfa3737a"
+  },
+  {
+   "ebook_id": "13196",
+   "doc_id": "pg13196",
+   "rel_path": "pg13196.txt",
+   "title": "Quiet Talks on Prayer",
+   "author": "Gordon, S. D. (Samuel Dickey), 1859-1936",
+   "language": "English",
+   "bytes": 292637,
+   "sha256": "4738490141748b656f07ce359ba999148c6a1bb40d29af5063c665877c72cb0a"
+  },
+  {
+   "ebook_id": "21321",
+   "doc_id": "pg21321",
+   "rel_path": "pg21321.txt",
+   "title": "Before the Dawn: A Story of the Fall of Richmond",
+   "author": "Altsheler, Joseph A. (Joseph Alexander), 1862-1919",
+   "language": "English",
+   "bytes": 678811,
+   "sha256": "8910c3120d54c10db0e899af7c0a07df076da72d8ade3a79dc5b2408bf19fb2d"
+  },
+  {
+   "ebook_id": "15784",
+   "doc_id": "pg15784",
+   "rel_path": "pg15784.txt",
+   "title": "The Chronology of Ancient Kingdoms Amended\nTo which is Prefix'd, A Short Chronicle from the First Memory of Things in Europe, to the Conquest of Persia by Alexander the Great",
+   "author": "Newton, Isaac, 1642-1727",
+   "language": "English",
+   "bytes": 527494,
+   "sha256": "76f6620b9849b3025cd82aef16b043c61ccba0f8fea30bdefcd4b8cc81263ab3"
+  },
+  {
+   "ebook_id": "2479",
+   "doc_id": "pg2479",
+   "rel_path": "pg2479.txt",
+   "title": "The Friendly Road: New Adventures in Contentment",
+   "author": "Grayson, David, 1870-1946",
+   "language": "English",
+   "bytes": 317345,
+   "sha256": "57a0600b995d50ebde406585f9bc7d9dc3d033a354b407676bdfa9c08bd5b8fc"
+  },
+  {
+   "ebook_id": "25717",
+   "doc_id": "pg25717",
+   "rel_path": "pg25717.txt",
+   "title": "The History of the Decline and Fall of the Roman Empire\nTable of Contents with links in the HTML file to the two Project Gutenberg editions (12 volumes)",
+   "author": "Gibbon, Edward, 1737-1794; Milman, Henry Hart, 1791-1868 [Commentator]; Widger, David, 1932-2021 [Editor]",
+   "language": "English",
+   "bytes": 10507953,
+   "sha256": "e1d1aacf9308bffa149dc8916d70870e3d81d4b313473ee07ee2678ae145c56a"
+  },
+  {
+   "ebook_id": "29566",
+   "doc_id": "pg29566",
+   "rel_path": "pg29566.txt",
+   "title": "The Centurion's Story",
+   "author": "Burrell, David James, 1844-1926",
+   "language": "English",
+   "bytes": 18375,
+   "sha256": "5680cc75231312e2cd06e5781519806e2e7e6c0fb3d66f1f53ce790d55443c07"
+  },
+  {
+   "ebook_id": "27237",
+   "doc_id": "pg27237",
+   "rel_path": "pg27237.txt",
+   "title": "An Essay on the Scriptural Doctrine of Immortality",
+   "author": "Challis, James, 1803-1882",
+   "language": "English",
+   "bytes": 201652,
+   "sha256": "aba49e231d6a17a66a3c24673b7eeed441f8a2f2d8f9e083cdb78743c9697fde"
+  },
+  {
+   "ebook_id": "19961",
+   "doc_id": "pg19961",
+   "rel_path": "pg19961.txt",
+   "title": "Aboriginal Remains in Verde Valley, Arizona\nThirteenth Annual Report of the Bureau of Ethnology to the Secretary of the Smithsonian Institution, 1891-92, Government Printing Office, Washington, 1896, pages 179-262",
+   "author": "Mindeleff, Cosmos, 1863-",
+   "language": "English",
+   "bytes": 218202,
+   "sha256": "c2d88dcc9a648d82438b5f1ead78ea4bf6289368b340a93bc245673527b02cc5"
+  },
+  {
+   "ebook_id": "15261",
+   "doc_id": "pg15261",
+   "rel_path": "pg15261.txt",
+   "title": "A Portraiture of Quakerism, Volume 2\nTaken from a View of the Education and Discipline, Social Manners, Civil and Political Economy, Religious Principles and Character, of the Society of Friends",
+   "author": "Clarkson, Thomas, 1760-1846",
+   "language": "English",
+   "bytes": 463524,
+   "sha256": "7ca311e95e60acea86ec27edf9396df780ebf5df5d45058a5fb2f9cd92321e4c"
+  },
+  {
+   "ebook_id": "24186",
+   "doc_id": "pg24186",
+   "rel_path": "pg24186.txt",
+   "title": "Zionism and Anti-Semitism",
+   "author": "Nordau, Max Simon, 1849-1923; Gottheil, Gustav, 1827-1903",
+   "language": "English",
+   "bytes": 64553,
+   "sha256": "013e62f0e60afb217be5269229d2f0b9e8428d19daf05e43fe8a5dff16b55b60"
+  },
+  {
+   "ebook_id": "23379",
+   "doc_id": "pg23379",
+   "rel_path": "pg23379.txt",
+   "title": "Old Mr. Wiley",
+   "author": "La Spina, Greye, 1880-1969",
+   "language": "English",
+   "bytes": 37701,
+   "sha256": "a545ea046921768be16d07d7670c6912081114998edc4d291d284923d3b16845"
+  },
+  {
+   "ebook_id": "13267",
+   "doc_id": "pg13267",
+   "rel_path": "pg13267.txt",
+   "title": "The Threshold Grace: Meditations in the Psalms",
+   "author": "Ainsworth, Percy C. (Percy Clough), 1873-1909",
+   "language": "English",
+   "bytes": 81409,
+   "sha256": "d1815a54aca56017812d17fe393d52a824966c5806e769fa69f85a77e9109f68"
+  },
+  {
+   "ebook_id": "18590",
+   "doc_id": "pg18590",
+   "rel_path": "pg18590.txt",
+   "title": "The Letters of Cassiodorus\nBeing a Condensed Translation of the Variae Epistolae of Magnus Aurelius Cassiodorus Senator",
+   "author": "Cassiodorus, Senator, 487?-585?; Hodgkin, Thomas, 1831-1913 [Translator]",
+   "language": "English",
+   "bytes": 1164504,
+   "sha256": "cb672cbfa2a76659470397867f00a12976cfb27e9c81ccf1b967ca70234c5b55"
+  },
+  {
+   "ebook_id": "13641",
+   "doc_id": "pg13641",
+   "rel_path": "pg13641.txt",
+   "title": "The American Missionary \u2014 Volume 42, No. 10, October, 1888",
+   "author": "Various",
+   "language": "English",
+   "bytes": 103930,
+   "sha256": "6797011373ec0da3d86a3e162511b30065d63a3bd1d069e039f2ee50ea1d8d52"
+  },
+  {
+   "ebook_id": "10864",
+   "doc_id": "pg10864",
+   "rel_path": "pg10864.txt",
+   "title": "A Visit to the Monastery of La Trappe in 1817\nWith Notes Taken During a Tour Through Le Perche, Normandy, Bretagne, Poitou, Anjou, Le Bocage, Touraine, Orleanois, and the Environs of Paris.\nIllustrated with Numerous Coloured Engravings, from Drawings Made on the Spot",
+   "author": "Fellowes, W. D. (William Dorset), 1769-1852",
+   "language": "English",
+   "bytes": 186106,
+   "sha256": "7db1977f6296417346ad6c6801b59ed48dc8ab249a38ae9b462aed134062cb3f"
+  },
+  {
+   "ebook_id": "10662",
+   "doc_id": "pg10662",
+   "rel_path": "pg10662.txt",
+   "title": "The Night Land",
+   "author": "Hodgson, William Hope, 1877-1918",
+   "language": "English",
+   "bytes": 986435,
+   "sha256": "a86cc59ae089d506d9394e60e43f2dd0a1148f24c5c6ace5ab1e98888930d69e"
+  },
+  {
+   "ebook_id": "12087",
+   "doc_id": "pg12087",
+   "rel_path": "pg12087.txt",
+   "title": "The American Missionary \u2014 Volume 42, No. 04, April, 1888",
+   "author": "Various",
+   "language": "English",
+   "bytes": 99575,
+   "sha256": "acaef8db9084abe2c7058c74e278d3b3117e886cf63921ae7fd3e0fca61a0af9"
+  },
+  {
+   "ebook_id": "25906",
+   "doc_id": "pg25906",
+   "rel_path": "pg25906.txt",
+   "title": "The American Missionary \u2014 Volume 50, No. 09, September, 1896",
+   "author": "Various",
+   "language": "English",
+   "bytes": 114632,
+   "sha256": "00bae1f68a363c96138f255f813e9ff2dc941de51122c6141569e37a4ff6b31f"
+  },
+  {
+   "ebook_id": "12813",
+   "doc_id": "pg12813",
+   "rel_path": "pg12813.txt",
+   "title": "Quit Your Worrying!",
+   "author": "James, George Wharton, 1858-1923",
+   "language": "English",
+   "bytes": 290465,
+   "sha256": "63b33c82513bdf65b4077e99d3f1e366bf5c46d153f1291b89bcedfb7956b4bc"
+  },
+  {
+   "ebook_id": "28172",
+   "doc_id": "pg28172",
+   "rel_path": "pg28172.txt",
+   "title": "A Solemn Caution Against the Ten Horns of Calvinism",
+   "author": "Taylor, Thomas, 1738-1816",
+   "language": "English",
+   "bytes": 40307,
+   "sha256": "8e0a7d00727b440819df051654338895f397caae9bade60aca23060bd53975ad"
+  },
+  {
+   "ebook_id": "13575",
+   "doc_id": "pg13575",
+   "rel_path": "pg13575.txt",
+   "title": "How to Observe in Archaeology\nSuggestions for Travellers in the Near and Middle East",
+   "author": "British Museum; Hill, George Francis, Sir, 1867-1948 [Editor]",
+   "language": "English",
+   "bytes": 182583,
+   "sha256": "08fc46d5e06be601e4debc0d07d8d63a7dd63fc2138ba24a366db122084aa6cc"
+  },
+  {
+   "ebook_id": "28433",
+   "doc_id": "pg28433",
+   "rel_path": "pg28433.txt",
+   "title": "Richard II\nMakers of History",
+   "author": "Abbott, Jacob, 1803-1879",
+   "language": "English",
+   "bytes": 372163,
+   "sha256": "21bc99f9a5e51138b47922bff73ce5c657eb7ba8e446d226bebd621775da84d2"
+  },
+  {
+   "ebook_id": "20935",
+   "doc_id": "pg20935",
+   "rel_path": "pg20935.txt",
+   "title": "The Substance of a Dream",
+   "author": "Bain, F. W. (Francis William), 1863-1940",
+   "language": "English",
+   "bytes": 232692,
+   "sha256": "2e2e83528f751d5a60f8c015496c6ac87267c615ac9302f44b2ac78501550eea"
+  },
+  {
+   "ebook_id": "2553",
+   "doc_id": "pg2553",
+   "rel_path": "pg2553.txt",
+   "title": "Jeanne D'Arc: Her Life And Death",
+   "author": "Oliphant, Mrs. (Margaret), 1828-1897",
+   "language": "English",
+   "bytes": 624365,
+   "sha256": "3b1065ba310f9ddb38eccd2484eac73bf6e35bd1e1b0901d9d3084268ac9a700"
+  },
+  {
+   "ebook_id": "10484",
+   "doc_id": "pg10484",
+   "rel_path": "pg10484.txt",
+   "title": "Beacon Lights of History, Volume 03: Ancient Achievements",
+   "author": "Lord, John, 1810-1894",
+   "language": "English",
+   "bytes": 482597,
+   "sha256": "41f17d5e4e15827cca9c6e0d87e9705974ff2c3bae9a1d2638ff646be1a0df62"
+  },
+  {
+   "ebook_id": "16700",
+   "doc_id": "pg16700",
+   "rel_path": "pg16700.txt",
+   "title": "The Ancient Church: Its History, Doctrine, Worship, and Constitution",
+   "author": "Killen, W. D. (William Dool), 1806-1902",
+   "language": "English",
+   "bytes": 1385566,
+   "sha256": "180e728765ffb60007f862b4a495be266a25d9b47f408039f3e832cb9897c3ac"
+  },
+  {
+   "ebook_id": "26622",
+   "doc_id": "pg26622",
+   "rel_path": "pg26622.txt",
+   "title": "How to Read the Crystal; or, Crystal and Seer",
+   "author": "Sepharial, 1864-1929",
+   "language": "English",
+   "bytes": 72320,
+   "sha256": "ad2888d51f1da4d95d3c2382df250cc8affbc1556eb7da2beaeae7df97d0d900"
+  },
+  {
+   "ebook_id": "19096",
+   "doc_id": "pg19096",
+   "rel_path": "pg19096.txt",
+   "title": "Indian Legends and Other Poems",
+   "author": "Horsford, Mary Gardiner, 1824-1855",
+   "language": "English",
+   "bytes": 84802,
+   "sha256": "afe7dc186ede7c5df8ad90027db4ef016f7560f18b02d4e71e12ef0411ff882c"
+  },
+  {
+   "ebook_id": "14641",
+   "doc_id": "pg14641",
+   "rel_path": "pg14641.txt",
+   "title": "The Golden Calf, Which the World Adores, and Desires\nIn Which Is Handled the Most Rare and Incomparable Wonder of Nature, in Transmuting Metals; viz. How the Intire Substance of Lead, Was in One Moment Transmuted in Gold-Obrizon, with an Exceeding Small Particle of the True Philosophick Stone",
+   "author": "Helvetius, Johann Friedrich, -1709",
+   "language": "English",
+   "bytes": 93150,
+   "sha256": "43d3112401c10dd9bee81e288d8fbd3191720bdeea70013b4119cd8caf3e6ccb"
+  },
+  {
+   "ebook_id": "22062",
+   "doc_id": "pg22062",
+   "rel_path": "pg22062.txt",
+   "title": "The Mathematicall Praeface to Elements of Geometrie of Euclid of Megara",
+   "author": "Dee, John, 1527-1608",
+   "language": "English",
+   "bytes": 210625,
+   "sha256": "b94f058dc7334b3a2d7f6434197ebf00fbf54862c171014b73efbdbc63cd7cda"
+  },
+  {
+   "ebook_id": "16859",
+   "doc_id": "pg16859",
+   "rel_path": "pg16859.txt",
+   "title": "Woman's Endurance",
+   "author": "Luckhoff, A. D. (August D.)",
+   "language": "English",
+   "bytes": 146662,
+   "sha256": "658792327571a85e4a11934bc9c9c67900ace7c945f5c901a58253c3ae19f232"
+  },
+  {
+   "ebook_id": "25891",
+   "doc_id": "pg25891",
+   "rel_path": "pg25891.txt",
+   "title": "Answers to Prayer, from George M\u00fcller's Narratives",
+   "author": "M\u00fcller, George, 1805-1898; Brooks, A. E. C. [Editor]",
+   "language": "English",
+   "bytes": 174742,
+   "sha256": "07c12464d7450c3045220282aaecac883e13a66cf2f2ed880f763d7e8666b6ca"
+  },
+  {
+   "ebook_id": "14232",
+   "doc_id": "pg14232",
+   "rel_path": "pg14232.txt",
+   "title": "A Celtic Psaltery\nBeing Mainly Renderings in English Verse from Irish & Welsh Poetry",
+   "author": "Graves, Alfred Perceval, 1846-1931",
+   "language": "English",
+   "bytes": 177149,
+   "sha256": "da7292c506fe4c0011b1c107d449e917ec7623ab3a087bb1f8974cae3251ccef"
+  },
+  {
+   "ebook_id": "14501",
+   "doc_id": "pg14501",
+   "rel_path": "pg14501.txt",
+   "title": "The Forest of Vazon\nA Guernsey Legend of the Eighth Century",
+   "author": "Anonymous",
+   "language": "English",
+   "bytes": 116361,
+   "sha256": "5d3b7cf17bebf4a8b28fbda003384e06dd1c396fbaa2091910d0a0e184723710"
+  },
+  {
+   "ebook_id": "16653",
+   "doc_id": "pg16653",
+   "rel_path": "pg16653.txt",
+   "title": "Myths of Babylonia and Assyria",
+   "author": "Mackenzie, Donald A. (Donald Alexander), 1873-1936",
+   "language": "English",
+   "bytes": 927338,
+   "sha256": "d2aa862b593351dfd1b2580fdb5b2fd4913ee95b4c7e24a76d64b83e59727c62"
+  },
+  {
+   "ebook_id": "18105",
+   "doc_id": "pg18105",
+   "rel_path": "pg18105.txt",
+   "title": "Genesis",
+   "author": "Piper, H. Beam, 1904-1964",
+   "language": "English",
+   "bytes": 49548,
+   "sha256": "b69303aaac1ab611ef9719762f38cfb370f11fdc2956b21136bbb936e405b5fd"
+  },
+  {
+   "ebook_id": "26308",
+   "doc_id": "pg26308",
+   "rel_path": "pg26308.txt",
+   "title": "Hints on extemporaneous preaching",
+   "author": "Ware, Henry, 1794-1843",
+   "language": "English",
+   "bytes": 111076,
+   "sha256": "4fd92abaa9c352a37c0cc791eec7b7725cf4348811e08933207d51d18a8c689e"
+  },
+  {
+   "ebook_id": "25907",
+   "doc_id": "pg25907",
+   "rel_path": "pg25907.txt",
+   "title": "Indian Child Life",
+   "author": "Eastman, Charles A., 1858-1939; Varian, George, 1865-1923 [Illustrator]",
+   "language": "English",
+   "bytes": 141345,
+   "sha256": "9cf098ef461c60f0a3efa34c8b7b82c2fb1c910e39c0385e6e76bf6fd9e0d743"
+  },
+  {
+   "ebook_id": "18466",
+   "doc_id": "pg18466",
+   "rel_path": "pg18466.txt",
+   "title": "The \u00c6neid of Virgil, Translated into English Verse",
+   "author": "Virgil, 71 BCE-20 BCE; Maine J. P. [Commentator]; Taylor, Edward Fairfax [Translator]",
+   "language": "English",
+   "bytes": 653981,
+   "sha256": "d838136fc2d8ab09bff5d97a0b2c4700fd45f8464fb918952e077db15bb8495a"
+  },
+  {
+   "ebook_id": "16141",
+   "doc_id": "pg16141",
+   "rel_path": "pg16141.txt",
+   "title": "The American Missionary \u2014 Volume 43, No. 06, June, 1889",
+   "author": "Various",
+   "language": "English",
+   "bytes": 118576,
+   "sha256": "e7ce3d06c32d53955e8d29a0ccf458f21a8a51349c41dcbe3256be647c26348a"
+  },
+  {
+   "ebook_id": "1986",
+   "doc_id": "pg1986",
+   "rel_path": "pg1986.txt",
+   "title": "Life and Death of Mr. Badman",
+   "author": "Bunyan, John, 1628-1688",
+   "language": "English",
+   "bytes": 409543,
+   "sha256": "56e23de0f1b2c42608e454e84e110bb1565777e083a1240009ab06ba115f3ba2"
+  },
+  {
+   "ebook_id": "25673",
+   "doc_id": "pg25673",
+   "rel_path": "pg25673.txt",
+   "title": "Historic Tales: The Romance of Reality. Vol. 11 (of 15), Roman",
+   "author": "Morris, Charles, 1833-1922",
+   "language": "English",
+   "bytes": 474391,
+   "sha256": "be248eb1a1864d921806621f89a1354a019732cdca0e8a682b65c4f8e69a2325"
+  },
+  {
+   "ebook_id": "1499",
+   "doc_id": "pg1499",
+   "rel_path": "pg1499.txt",
+   "title": "Beacon Lights of History, Volume 3 part 2: Renaissance and Reformation",
+   "author": "Lord, John, 1810-1894",
+   "language": "English",
+   "bytes": 592439,
+   "sha256": "7653c8d8f493dfc4ddf184d65f6b6a9bcfd32a57e47ad9e48bbc2c4a3e3f695b"
+  },
+  {
+   "ebook_id": "10345",
+   "doc_id": "pg10345",
+   "rel_path": "pg10345.txt",
+   "title": "Domestic Manners of the Americans",
+   "author": "Trollope, Frances Milton, 1780-1863",
+   "language": "English",
+   "bytes": 654124,
+   "sha256": "40a84ba16d04af9b0cc7fee878864285a323d1920f7c5a6d1685a83e84ab98a3"
+  },
+  {
+   "ebook_id": "28546",
+   "doc_id": "pg28546",
+   "rel_path": "pg28546.txt",
+   "title": "A history of England principally in the seventeenth century, Volume 1 (of 6)",
+   "author": "Ranke, Leopold von, 1795-1886",
+   "language": "English",
+   "bytes": 1267484,
+   "sha256": "d14642d80a1f36a390037f99a33c6e7ec4e5f64cf2a0e20766482a0c864aa1ca"
+  },
+  {
+   "ebook_id": "21905",
+   "doc_id": "pg21905",
+   "rel_path": "pg21905.txt",
+   "title": "A Guide for the Religious Instruction of Jewish Youth",
+   "author": "Reggio, Isaac Samuel, 1784-1855; Picciotto, M. H. [Translator]",
+   "language": "English",
+   "bytes": 150336,
+   "sha256": "2f7e2db00624132041707639263f7ea94f995ed4b5f59f050a79df57cce076b2"
+  },
+  {
+   "ebook_id": "19721",
+   "doc_id": "pg19721",
+   "rel_path": "pg19721.txt",
+   "title": "The Literary World Seventh Reader",
+   "author": "Metcalf, John Calvin, 1865-1949 [Editor]; Browne, Hetty Sibyl, 1875-1966 [Editor]; Withers, Sarah [Editor]",
+   "language": "English",
+   "bytes": 589905,
+   "sha256": "6dea06dc8601b41f3604bdc3cee7d9217ce57dfc517a4d0998eb99cfa9a4605b"
+  },
+  {
+   "ebook_id": "16765",
+   "doc_id": "pg16765",
+   "rel_path": "pg16765.txt",
+   "title": "History of the Wars, Books III and IV: The Vandalic War",
+   "author": "Procopius; Dewing, H. B. (Henry Bronson), 1882-1956 [Translator]",
+   "language": "English",
+   "bytes": 459416,
+   "sha256": "852b201a23a1767ebe6d7a439fea3e38382e0d2a8659ad8da02e08a8ec3b72f8"
+  },
+  {
+   "ebook_id": "1828",
+   "doc_id": "pg1828",
+   "rel_path": "pg1828.txt",
+   "title": "Chronicles of the Canongate, 1st Series",
+   "author": "Scott, Walter, 1771-1832",
+   "language": "English",
+   "bytes": 502677,
+   "sha256": "649e639f70672d7037df45d1e16dc01f1ca99505330aa9ac1627b4c7656bb215"
+  },
+  {
+   "ebook_id": "28314",
+   "doc_id": "pg28314",
+   "rel_path": "pg28314.txt",
+   "title": "The Yellow Fairy Book",
+   "author": "Lang, Andrew, 1844-1912 [Editor]; Ford, H. J. (Henry Justice), 1860-1941 [Illustrator]",
+   "language": "English",
+   "bytes": 612113,
+   "sha256": "ba306309d6d945279beec5524eb9c76d376932c1d09531471bac073369dc0ca4"
+  },
+  {
+   "ebook_id": "28484",
+   "doc_id": "pg28484",
+   "rel_path": "pg28484.txt",
+   "title": "The Philosophy of the Conditioned",
+   "author": "Mansel, Henry Longueville, 1820-1871",
+   "language": "English",
+   "bytes": 178370,
+   "sha256": "89ad5031a5580ef60eb6dfe5feb1f413e08dbdbd12cd0f67d834d04200d179b0"
+  },
+  {
+   "ebook_id": "22869",
+   "doc_id": "pg22869",
+   "rel_path": "pg22869.txt",
+   "title": "The Dark Door",
+   "author": "Nourse, Alan Edward, 1928-1992",
+   "language": "English",
+   "bytes": 49343,
+   "sha256": "6b82f2edd635c2892987611aea1a53dd6afe4478cf83d2920e29535ce8fba29c"
+  },
+  {
+   "ebook_id": "20659",
+   "doc_id": "pg20659",
+   "rel_path": "pg20659.txt",
+   "title": "Ministry of Disturbance",
+   "author": "Piper, H. Beam, 1904-1964; Van Dongen, H. R., 1920-2010 [Illustrator]",
+   "language": "English",
+   "bytes": 98451,
+   "sha256": "f4bedf3b75e2f77b409b0dd091781de9a02443332954ffc9f7c8b2fcbdeddc0b"
+  },
+  {
+   "ebook_id": "16208",
+   "doc_id": "pg16208",
+   "rel_path": "pg16208.txt",
+   "title": "The works of John Dryden, now first collected in eighteen volumes. Volume 05",
+   "author": "Dryden, John, 1631-1700; Scott, Walter, 1771-1832 [Editor]",
+   "language": "English",
+   "bytes": 626130,
+   "sha256": "c97d2ed341ea015d743263b397e03f5d6ac3da61a16b6d3fafd460565a787e72"
+  },
+  {
+   "ebook_id": "13012",
+   "doc_id": "pg13012",
+   "rel_path": "pg13012.txt",
+   "title": "A Compilation of the Messages and Papers of the Presidents. Volume 7, part 1: Ulysses S. Grant",
+   "author": "Richardson, James D. (James Daniel), 1843-1914 [Editor]",
+   "language": "English",
+   "bytes": 1224779,
+   "sha256": "f92803d61b8d6e1e9f569038624b44b8113b516ba5ac1a26bf67df2380f965cd"
+  },
+  {
+   "ebook_id": "26967",
+   "doc_id": "pg26967",
+   "rel_path": "pg26967.txt",
+   "title": "The Coming of the Ice",
+   "author": "Peyton, Green, 1907-1968; Paul, Frank R. (Frank Rudolph), 1884-1963 [Illustrator]",
+   "language": "English",
+   "bytes": 34609,
+   "sha256": "9d8d5c4b3bc702a291ef133348abccc493230e61a799a4d2d5fbd72fd3023ff6"
+  },
+  {
+   "ebook_id": "11125",
+   "doc_id": "pg11125",
+   "rel_path": "pg11125.txt",
+   "title": "A Compilation of the Messages and Papers of the Presidents. Volume 5, part 3: Franklin Pierce",
+   "author": "Richardson, James D. (James Daniel), 1843-1914 [Editor]",
+   "language": "English",
+   "bytes": 646689,
+   "sha256": "5f39ecd4125a750dac41f88534d68273ec5d5bef0b78565b277ee7c727d708a2"
+  },
+  {
+   "ebook_id": "29196",
+   "doc_id": "pg29196",
+   "rel_path": "pg29196.txt",
+   "title": "Mutineer",
+   "author": "Shea, Robert, 1933-1994",
+   "language": "English",
+   "bytes": 21619,
+   "sha256": "be667f6190c7a0cd0d2fdeeb699bf345b9aac3b0463d8012ad7c3e9de60d4ac0"
+  },
+  {
+   "ebook_id": "11000",
+   "doc_id": "pg11000",
+   "rel_path": "pg11000.txt",
+   "title": "An Old Babylonian Version of the Gilgamesh Epic",
+   "author": "Jastrow, Morris, 1861-1921; Clay, Albert Tobias, 1866-1925",
+   "language": "English",
+   "bytes": 226861,
+   "sha256": "d90999aa0c82e9a147cb1c77abedd00d294f6e40da6f9310492ecefb1339c363"
+  },
+  {
+   "ebook_id": "26416",
+   "doc_id": "pg26416",
+   "rel_path": "pg26416.txt",
+   "title": "The Naval History of the United States. Volume 2",
+   "author": "Abbot, Willis J. (Willis John), 1863-1934; Jackson, W. C. [Illustrator]; McVickar, H. W. (Harry Whitney), 1860-1905 [Illustrator]",
+   "language": "English",
+   "bytes": 941202,
+   "sha256": "2007d50c23df435bb62f4dd550296329cef24665acbb6b8c3d1b16f853516709"
+  },
+  {
+   "ebook_id": "28369",
+   "doc_id": "pg28369",
+   "rel_path": "pg28369.txt",
+   "title": "Hebrew Literature",
+   "author": "Wilson, Epiphanius, 1845-1916 [Editor]",
+   "language": "English",
+   "bytes": 858111,
+   "sha256": "e1fca1b1cca593dd13ef2a0c494205b15cc244ea3f36b89b1126024303d9846f"
+  },
+  {
+   "ebook_id": "27886",
+   "doc_id": "pg27886",
+   "rel_path": "pg27886.txt",
+   "title": "India and the Indians",
+   "author": "Elwin, Edward Fenton, 1853-1921",
+   "language": "English",
+   "bytes": 484290,
+   "sha256": "c26b2f453f125c70c5ec61cb95026688248a64b47715bc464982a37a1477936f"
+  },
+  {
+   "ebook_id": "14809",
+   "doc_id": "pg14809",
+   "rel_path": "pg14809.txt",
+   "title": "The Origin and Deeds of the Goths",
+   "author": "Jordanes, active 6th century; Mierow, Charles Christopher, 1883- [Translator]",
+   "language": "English",
+   "bytes": 188483,
+   "sha256": "ccfef6212858ce2f57f031a222bd26c2285696b15c70873f8400dfe634c87982"
+  },
+  {
+   "ebook_id": "16328",
+   "doc_id": "pg16328",
+   "rel_path": "pg16328.txt",
+   "title": "Beowulf: An Anglo-Saxon Epic Poem",
+   "author": "Hall, J. Lesslie (John Lesslie), 1856-1928 [Translator]",
+   "language": "English",
+   "bytes": 273951,
+   "sha256": "46f4ff0504c04d5497f1c6caf8601383e3a1f4478c68cbf0ec385ca58547620c"
+  },
+  {
+   "ebook_id": "18753",
+   "doc_id": "pg18753",
+   "rel_path": "pg18753.txt",
+   "title": "The Space Pioneers",
+   "author": "Rockwell, Carey; Ley, Willy, 1906-1969 [Contributor]; Glanzman, Louis [Illustrator]",
+   "language": "English",
+   "bytes": 297426,
+   "sha256": "4c896664826fc61672964de89fe74488c3073d6a3f8559e743fbb889b18d05cd"
+  },
+  {
+   "ebook_id": "13824",
+   "doc_id": "pg13824",
+   "rel_path": "pg13824.txt",
+   "title": "The National Preacher, Vol. 2 No. 7 Dec. 1827\nOr Original Monthly Sermons from Living Ministers, Sermons XXVI. and\nXXVII.",
+   "author": "Dickinson, Austin, 1791-1849 [Editor]; Baldwin, Elihu W. (Elihu Whittlesey), 1789-1840; Leland, Aaron W. (Aaron Whitney), 1787-1871",
+   "language": "English",
+   "bytes": 60454,
+   "sha256": "c1fda1b06b6217e17678f64823841124f153b909a4d398f0597014df099d7009"
+  },
+  {
+   "ebook_id": "23337",
+   "doc_id": "pg23337",
+   "rel_path": "pg23337.txt",
+   "title": "Tight Squeeze",
+   "author": "Ing, Dean, 1931-2020",
+   "language": "English",
+   "bytes": 35532,
+   "sha256": "d2c35a23eadeb0a470502f11e10ded72404fc1262e1c5e459f2ea41ea50fa592"
+  },
+  {
+   "ebook_id": "21274",
+   "doc_id": "pg21274",
+   "rel_path": "pg21274.txt",
+   "title": "The American Cyclops, the Hero of New Orleans, and Spoiler of Silver Spoons",
+   "author": "McLaughlin, J. Fairfax (James Fairfax), 1839-1903",
+   "language": "English",
+   "bytes": 12753,
+   "sha256": "608a002b3ea6d63f02448f15386b743b51d17784575fbe989001a465b12d20d5"
+  },
+  {
+   "ebook_id": "22680",
+   "doc_id": "pg22680",
+   "rel_path": "pg22680.txt",
+   "title": "The Biglow Papers",
+   "author": "Lowell, James Russell, 1819-1891; Hughes, Thomas, 1822-1896 [Editor]",
+   "language": "English",
+   "bytes": 287764,
+   "sha256": "6475714d837ab77555b994245ed00e41568246370e68b8288bcb90f47a82c2cc"
+  },
+  {
+   "ebook_id": "12679",
+   "doc_id": "pg12679",
+   "rel_path": "pg12679.txt",
+   "title": "A Trip Abroad\nAn Account of a Journey to the Earthly Canaan and the Land of the Ancient Pharaohs; To Which Are Appended a Brief Consideration of the Geography and History of Palestine, and a Chapter on Churches of Christ in Great Britain",
+   "author": "Janes, Don Carlos, 1877-1944",
+   "language": "English",
+   "bytes": 310780,
+   "sha256": "cdabe007e913fbc70a273f48749a23a40e696c419c2bf131e575724b09b9e6bf"
+  },
+  {
+   "ebook_id": "22467",
+   "doc_id": "pg22467",
+   "rel_path": "pg22467.txt",
+   "title": "Sand Doom",
+   "author": "Leinster, Murray, 1896-1975",
+   "language": "English",
+   "bytes": 98186,
+   "sha256": "ab60cea97332eadff04553c10d0ca390148194cac8a8539c3b04a957f16352e9"
+  },
+  {
+   "ebook_id": "22171",
+   "doc_id": "pg22171",
+   "rel_path": "pg22171.txt",
+   "title": "The Radiant Shell",
+   "author": "Ernst, Paul, 1899-1985",
+   "language": "English",
+   "bytes": 42290,
+   "sha256": "5df51ba52228b91f45360faa8a492e1136b4bfd85e8ddf2bdf7218d4923cfe17"
+  },
+  {
+   "ebook_id": "26292",
+   "doc_id": "pg26292",
+   "rel_path": "pg26292.txt",
+   "title": "The Star Hyacinths",
+   "author": "Schmitz, James H., 1911-1981; Finlay, Virgil, 1914-1971 [Illustrator]",
+   "language": "English",
+   "bytes": 91441,
+   "sha256": "ad877639365314c65bb799abaf418c0cd7000638252f22a4a60242d79bea265b"
+  },
+  {
+   "ebook_id": "21991",
+   "doc_id": "pg21991",
+   "rel_path": "pg21991.txt",
+   "title": "Face to Face with Kaiserism",
+   "author": "Gerard, James W. (James Watson), 1867-1951",
+   "language": "English",
+   "bytes": 542011,
+   "sha256": "63182d6f93d245d6c9403f9de5a9075c8637daa33d33135fe4e50b2d6780f9a8"
+  },
+  {
+   "ebook_id": "1209",
+   "doc_id": "pg1209",
+   "rel_path": "pg1209.txt",
+   "title": "History of the Conquest of Peru",
+   "author": "Prescott, William Hickling, 1796-1859",
+   "language": "English",
+   "bytes": 1277605,
+   "sha256": "2b86e940f8b2adad682ba00b50bb8e1e95bcbc7473916e49057abfc055772322"
+  },
+  {
+   "ebook_id": "22897",
+   "doc_id": "pg22897",
+   "rel_path": "pg22897.txt",
+   "title": "The Ideal",
+   "author": "Weinbaum, Stanley G. (Stanley Grauman), 1902-1935",
+   "language": "English",
+   "bytes": 46031,
+   "sha256": "83a6f2efa3e722790d8d2a2a0d0f9b2694f8df3aa1f8df399f6efe23d3bb5310"
+  },
+  {
+   "ebook_id": "149",
+   "doc_id": "pg149",
+   "rel_path": "pg149.txt",
+   "title": "The Lost Continent",
+   "author": "Burroughs, Edgar Rice, 1875-1950",
+   "language": "English",
+   "bytes": 211025,
+   "sha256": "3ed13d79ac7e899024b5eaf7df258486111ee3fdd629005f1e0ec611e4172e33"
+  },
+  {
+   "ebook_id": "19449",
+   "doc_id": "pg19449",
+   "rel_path": "pg19449.txt",
+   "title": "The North American Indian, Vol. 1",
+   "author": "Curtis, Edward S., 1868-1952",
+   "language": "English",
+   "bytes": 384564,
+   "sha256": "f5b79d90b46e5013fdc7410a9fee5b58a78242feb3b758a12a5f654ddb85a3fc"
+  },
+  {
+   "ebook_id": "10516",
+   "doc_id": "pg10516",
+   "rel_path": "pg10516.txt",
+   "title": "Bits about Home Matters",
+   "author": "Jackson, Helen Hunt, 1830-1885",
+   "language": "English",
+   "bytes": 299073,
+   "sha256": "649dfe625093c9e764fcfdd85a1eeaec03dcf0b1cb28064597ff70b4a96ba2c6"
+  },
+  {
+   "ebook_id": "29931",
+   "doc_id": "pg29931",
+   "rel_path": "pg29931.txt",
+   "title": "The Big Tomorrow",
+   "author": "Shaver, Richard S., 1907-1975; Kossin, Sandy [Illustrator]",
+   "language": "English",
+   "bytes": 30931,
+   "sha256": "4c4d33e22e4f78678b6423c04d692fa741180788b6888245fc674c9461898d87"
+  },
+  {
+   "ebook_id": "27988",
+   "doc_id": "pg27988",
+   "rel_path": "pg27988.txt",
+   "title": "Museum of Antiquity: A Description of Ancient Life",
+   "author": "Yaggy, L. W. (Levi W.); Haines, T. L. (Thomas Louis), 1844-",
+   "language": "English",
+   "bytes": 1671780,
+   "sha256": "4c2dd27d0124d7dfb9a4c6ee2672b850699f280460d4d6b48f20ddef48bd70e0"
+  },
+  {
+   "ebook_id": "24600",
+   "doc_id": "pg24600",
+   "rel_path": "pg24600.txt",
+   "title": "Is Slavery Sanctioned by the Bible?",
+   "author": "Allen, Isaac",
+   "language": "English",
+   "bytes": 59674,
+   "sha256": "ed7245540643e96bb43e38e961a1d211cdabe802690c0a0bb87455b2427e0364"
+  },
+  {
+   "ebook_id": "1067",
+   "doc_id": "pg1067",
+   "rel_path": "pg1067.txt",
+   "title": "Personal Memoirs of U. S. Grant \u2014 Volume 1",
+   "author": "Grant, Ulysses S. (Ulysses Simpson), 1822-1885",
+   "language": "English",
+   "bytes": 731761,
+   "sha256": "a4921902860c24532099616587aeca7a2651fa7c7cb152abaa4c98a660bfeab2"
+  },
+  {
+   "ebook_id": "11217",
+   "doc_id": "pg11217",
+   "rel_path": "pg11217.txt",
+   "title": "The Visioning: A Novel",
+   "author": "Glaspell, Susan, 1882?-1948",
+   "language": "English",
+   "bytes": 623755,
+   "sha256": "d15c2a064e85a37efed2e9c48459d13155c9cab7382917539766e39ebd44b3ec"
+  },
+  {
+   "ebook_id": "16283",
+   "doc_id": "pg16283",
+   "rel_path": "pg16283.txt",
+   "title": "Idolatry: A Romance",
+   "author": "Hawthorne, Julian, 1846-1934",
+   "language": "English",
+   "bytes": 453923,
+   "sha256": "403f83a087e860a752accfa2cce72bf7a8b9871feec50da68525e40d6f88d90a"
+  },
+  {
+   "ebook_id": "29540",
+   "doc_id": "pg29540",
+   "rel_path": "pg29540.txt",
+   "title": "Grace, Actual and Habitual: A Dogmatic Treatise",
+   "author": "Pohle, Joseph, 1852-1922; Preuss, Arthur, 1871-1934 [Editor]",
+   "language": "English",
+   "bytes": 830255,
+   "sha256": "1629b5a224744de374c21eb9e7722a264beb8465e29f6646d81d951026a97110"
+  },
+  {
+   "ebook_id": "28478",
+   "doc_id": "pg28478",
+   "rel_path": "pg28478.txt",
+   "title": "Notes and Queries, Number 196, July 30, 1853\nA Medium of Inter-communication for Literary Men, Artists, Antiquaries, Genealogists, etc.",
+   "author": "Various; Bell, George, 1814-1890 [Editor]",
+   "language": "English",
+   "bytes": 135802,
+   "sha256": "8718b57f3f5a973629df6c65b9c3c5026a931cbc20765b8dd021cb7bda5534e1"
+  },
+  {
+   "ebook_id": "10115",
+   "doc_id": "pg10115",
+   "rel_path": "pg10115.txt",
+   "title": "Two Centuries of Costume in America, Volume 1 (1620-1820)",
+   "author": "Earle, Alice Morse, 1851-1911",
+   "language": "English",
+   "bytes": 514179,
+   "sha256": "76c1e927f64677982e3a69909883487830822e49abdf8211f59a7d0e46ea8226"
+  },
+  {
+   "ebook_id": "18376",
+   "doc_id": "pg18376",
+   "rel_path": "pg18376.txt",
+   "title": "A Lecture on the Preservation of Health",
+   "author": "Garnett, Thomas, 1766-1802",
+   "language": "English",
+   "bytes": 67100,
+   "sha256": "74edb9202c0f1a1f9b964b4910a534f74f81c9d411fe856c8ef3ec21e5b4434c"
+  },
+  {
+   "ebook_id": "23868",
+   "doc_id": "pg23868",
+   "rel_path": "pg23868.txt",
+   "title": "Vanishing Point",
+   "author": "Beck, C. C. (Charles Clarence), 1910-1989; Martinez [Illustrator]",
+   "language": "English",
+   "bytes": 10842,
+   "sha256": "e185a153aa830fc897d590fb04875d2b06223cf6b89f35d3c75037fe86740d8f"
+  },
+  {
+   "ebook_id": "11114",
+   "doc_id": "pg11114",
+   "rel_path": "pg11114.txt",
+   "title": "Debate on Woman Suffrage in the Senate of the United States,\n2d Session, 49th Congress, December 8, 1886, and January 25, 1887",
+   "author": "Various",
+   "language": "English",
+   "bytes": 388593,
+   "sha256": "03e106ab0b9612590139ff9e5d94e79f5a7b948f65410dd7f4e52219dce5a0e5"
+  },
+  {
+   "ebook_id": "26341",
+   "doc_id": "pg26341",
+   "rel_path": "pg26341.txt",
+   "title": "On The Structure of Greek Tribal Society: An Essay",
+   "author": "Seebohm, Hugh E. (Hugh Exton), 1867-1946",
+   "language": "English",
+   "bytes": 268369,
+   "sha256": "cfd5c9f5574aebf8324eaad70db6af79759b5a6df987cce09d2551b617f7fe4d"
+  },
+  {
+   "ebook_id": "14429",
+   "doc_id": "pg14429",
+   "rel_path": "pg14429.txt",
+   "title": "Heroes of the Great Conflict; Life and Services of William Farrar\nSmith, Major General, United States Volunteer in the Civil War",
+   "author": "Wilson, James Harrison, 1837-1925",
+   "language": "English",
+   "bytes": 136603,
+   "sha256": "bd756c05e125a600b2116b89fd23cde0e2d79f94ef29e4f2c2be06689a11af98"
+  },
+  {
+   "ebook_id": "30204",
+   "doc_id": "pg30204",
+   "rel_path": "pg30204.txt",
+   "title": "Arrows of Freethought",
+   "author": "Foote, G. W. (George William), 1850-1915",
+   "language": "English",
+   "bytes": 225067,
+   "sha256": "911d848adca39a979cd84bd77b7f69e1e8b841a134a25a5f5f4e59b28feae595"
+  },
+  {
+   "ebook_id": "25541",
+   "doc_id": "pg25541",
+   "rel_path": "pg25541.txt",
+   "title": "American Eloquence, an Index of the Four Volumes\nStudies In American Political History - 1896",
+   "author": "Johnston, Alexander, 1849-1889 [Editor]; Woodburn, James Albert, 1856-1943 [Editor]",
+   "language": "English",
+   "bytes": 5912,
+   "sha256": "9e81659ab0b8de9394accf080431c94049c23999ecf9d6b918af67dedcbf1ff5"
+  },
+  {
+   "ebook_id": "23153",
+   "doc_id": "pg23153",
+   "rel_path": "pg23153.txt",
+   "title": "The Big Bounce",
+   "author": "Tevis, Walter S., 1928-1984",
+   "language": "English",
+   "bytes": 21350,
+   "sha256": "fb6f52e23e569ec867928faef79041dfc68a3bea029efbac4dc5b35c5ed5ce92"
+  },
+  {
+   "ebook_id": "13393",
+   "doc_id": "pg13393",
+   "rel_path": "pg13393.txt",
+   "title": "Notes and Queries, Number 41, August 10, 1850",
+   "author": "Various",
+   "language": "English",
+   "bytes": 86814,
+   "sha256": "4e7c05a1a0d03fa2b1039be4c0b990bfafc7af0603f814d2c3f3b20c1108ca99"
+  },
+  {
+   "ebook_id": "17152",
+   "doc_id": "pg17152",
+   "rel_path": "pg17152.txt",
+   "title": "Rosa's Quest\nOr, The Way to the Beautiful Land",
+   "author": "Wright, Anna Potter",
+   "language": "English",
+   "bytes": 144217,
+   "sha256": "61887f385573866d93ca5f0e0a0c7adf6772a9d447273116a4685f62ad2eb8a5"
+  },
+  {
+   "ebook_id": "1379",
+   "doc_id": "pg1379",
+   "rel_path": "pg1379.txt",
+   "title": "A Straight Deal; Or, The Ancient Grudge",
+   "author": "Wister, Owen, 1860-1938",
+   "language": "English",
+   "bytes": 262635,
+   "sha256": "b342f16432686ff07efb630679cad36543720c475a2098e2c5063b25962d8ab9"
+  },
+  {
+   "ebook_id": "24290",
+   "doc_id": "pg24290",
+   "rel_path": "pg24290.txt",
+   "title": "PRoblem",
+   "author": "Nourse, Alan Edward, 1928-1992",
+   "language": "English",
+   "bytes": 28274,
+   "sha256": "719324e406d11c734c464a0e58062598717f3de85efc2a4451b6842ec2932321"
+  },
+  {
+   "ebook_id": "22135",
+   "doc_id": "pg22135",
+   "rel_path": "pg22135.txt",
+   "title": "The Moral Economy",
+   "author": "Perry, Ralph Barton, 1876-1957",
+   "language": "English",
+   "bytes": 384622,
+   "sha256": "4db772dfe46b4f6d1923b4e89220e3d9e10cdf9eb391426a8f5ba00696c4fa1b"
+  },
+  {
+   "ebook_id": "13906",
+   "doc_id": "pg13906",
+   "rel_path": "pg13906.txt",
+   "title": "Conception Control and Its Effects on the Individual and the Nation",
+   "author": "Barrett, Florence Elizabeth, 1867-1945",
+   "language": "English",
+   "bytes": 43742,
+   "sha256": "77977658dcf437646b3325a0ccdf46873a5fbafabc615d71774498a9869b90ed"
+  },
+  {
+   "ebook_id": "15841",
+   "doc_id": "pg15841",
+   "rel_path": "pg15841.txt",
+   "title": "Leonie of the Jungle",
+   "author": "Conquest, Joan, 1883-1941",
+   "language": "English",
+   "bytes": 477705,
+   "sha256": "88edbad19e457705034335cf470ab36a328a1c97356475e158ff9968a0b5a9ec"
+  },
+  {
+   "ebook_id": "28952",
+   "doc_id": "pg28952",
+   "rel_path": "pg28952.txt",
+   "title": "Mr. Wicker's Window",
+   "author": "Dawson, Carley; Ward, Lynd, 1905-1985 [Illustrator]",
+   "language": "English",
+   "bytes": 323939,
+   "sha256": "c48c1c31e96382d36abe24fce13c5d75c189c0e7469d07c938efd6f3d1b885e2"
+  },
+  {
+   "ebook_id": "19312",
+   "doc_id": "pg19312",
+   "rel_path": "pg19312.txt",
+   "title": "Tablets of Abdul-Baha Abbas",
+   "author": "\u02bbAbdu'l-Bah\u00e1, 1844-1921",
+   "language": "English",
+   "bytes": 1203624,
+   "sha256": "18c2868dd8b04905f2e0af7c179ea4dfcb5b1eec379f9d2ba2cbd595d35d8475"
+  },
+  {
+   "ebook_id": "15194",
+   "doc_id": "pg15194",
+   "rel_path": "pg15194.txt",
+   "title": "Out To Win: The Story of America in France",
+   "author": "Dawson, Coningsby, 1883-1959",
+   "language": "English",
+   "bytes": 246974,
+   "sha256": "e04686e66cb4447a89aa314a8e143905c628c5ef901379fdc5493f5d61edef52"
+  },
+  {
+   "ebook_id": "15656",
+   "doc_id": "pg15656",
+   "rel_path": "pg15656.txt",
+   "title": "Representation of the Impiety and Immorality of the English Stage (1704); Some Thoughts Concerning the Stage in a Letter to a Lady (1704)",
+   "author": "Avery, Emmett Langdon, 1903-1970 [Author of introduction, etc.]; Woodward, Josiah, 1660-1712 [Contributor]",
+   "language": "English",
+   "bytes": 49492,
+   "sha256": "666adf994e6fc2fe63f6faa1c1734814c33a3bc9fc05c143ca05fd4049edd061"
+  },
+  {
+   "ebook_id": "29794",
+   "doc_id": "pg29794",
+   "rel_path": "pg29794.txt",
+   "title": "Tree, Spare that Woodman",
+   "author": "Dryfoos, Dave, 1915-2003",
+   "language": "English",
+   "bytes": 17032,
+   "sha256": "5d5d950133dbd83a13792268cabe06e53596ba37333bdd3f67ae53334dda56aa"
+  },
+  {
+   "ebook_id": "29948",
+   "doc_id": "pg29948",
+   "rel_path": "pg29948.txt",
+   "title": "Two Timer",
+   "author": "Brown, Fredric, 1906-1972",
+   "language": "English",
+   "bytes": 4620,
+   "sha256": "fa0aad0730857fd53e2590ee799471e3fbd503ba6fb0797c3d6a6cc44302ec34"
+  },
+  {
+   "ebook_id": "11738",
+   "doc_id": "pg11738",
+   "rel_path": "pg11738.txt",
+   "title": "Hindoo Tales; Or, the Adventures of Ten Princes",
+   "author": "Dandin, active 7th century; Jacob, Philip Whittington, 1805-1889 [Translator]",
+   "language": "English",
+   "bytes": 294101,
+   "sha256": "91a4a84b5d89ad2cfb2ec61d333f1edd77ea5b7b76c58d0b1196455a327b5178"
+  },
+  {
+   "ebook_id": "10541",
+   "doc_id": "pg10541",
+   "rel_path": "pg10541.txt",
+   "title": "Children's Classics in Dramatic Form, A Reader for the Fourth Grade",
+   "author": "Stevenson, Augusta, 1869-1976",
+   "language": "English",
+   "bytes": 143376,
+   "sha256": "2249ecba6b80829e46c039b4be97a89b92c66570191fde8827f81dae8887bcda"
+  },
+  {
+   "ebook_id": "17310",
+   "doc_id": "pg17310",
+   "rel_path": "pg17310.txt",
+   "title": "Tablets of Bah\u00e1'u'll\u00e1h Revealed after the Kitab-i-Aqdas",
+   "author": "Bah\u00e1'u'll\u00e1h, 1817-1892",
+   "language": "English",
+   "bytes": 377642,
+   "sha256": "ed79025bf11c35bb07c88ab8facc17cb6952e979f036172e361b90e86d8e4837"
+  },
+  {
+   "ebook_id": "29607",
+   "doc_id": "pg29607",
+   "rel_path": "pg29607.txt",
+   "title": "Astounding Stories of Super-Science, March 1930",
+   "author": "Various; Bates, Harry, 1900-1981 [Editor]",
+   "language": "English",
+   "bytes": 430891,
+   "sha256": "95b69a0a64a5d297efc74aa3bcf403f98dd701764f89909a90702cbd7bcd4e4a"
+  }
+ ]
+}
