@@ -1,0 +1,15 @@
+Moby Thesaurus II
+=================
+
+Source: Project Gutenberg eBook #3202, "Moby Thesaurus List" by Grady Ward.
+URL: https://www.gutenberg.org/ebooks/3202
+
+License status: Public Domain. The author states, in the work itself:
+
+    "This documentation, the software and/or database are:
+     Public Domain material by grant from the author, January, 2001."
+
+Files:
+
+- mthesaur.txt — Unabridged Moby Main Thesaurus (30,259 root words; ~2.5M synonyms
+  and related terms). Flat ASCII, one record per line, comma-separated, root word first.
