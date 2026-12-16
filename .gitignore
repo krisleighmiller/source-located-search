@@ -1,0 +1,6 @@
+# The prebuilt store is 541 MB, which is over GitHub's 100 MiB per-file limit,
+# so it is published as a release asset instead of a tracked file.
+db/*.db
+
+__pycache__/
+*.pyc
